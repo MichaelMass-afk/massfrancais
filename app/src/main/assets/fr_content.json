@@ -1,0 +1,6022 @@
+{
+ "levels": [
+  {
+   "id": "A1.1",
+   "name": "Niveau 1 · A1.1",
+   "description": "Grand débutant : premiers mots, se présenter, vocabulaire de base.",
+   "steps": [
+    {
+     "title": "Se présenter",
+     "vocab": [
+      [
+       "bonjour",
+       "salutation que l'on dit en commençant la journée"
+      ],
+      [
+       "merci",
+       "mot pour remercier quelqu'un"
+      ],
+      [
+       "au revoir",
+       "mot que l'on dit en partant"
+      ],
+      [
+       "s'il vous plaît",
+       "formule polie pour demander quelque chose"
+      ],
+      [
+       "enchanté",
+       "phrase que l'on dit quand on rencontre quelqu'un"
+      ],
+      [
+       "pardon",
+       "mot pour s'excuser"
+      ]
+     ],
+     "sentences": [
+      [
+       "Je m'",
+       "Dupont.",
+       "appelle",
+       [
+        "mange",
+        "habite"
+       ],
+       "« Je m'appelle » sert à donner son nom."
+      ],
+      [
+       "Bonjour, comment",
+       "?",
+       "allez-vous",
+       [
+        "êtes-vous",
+        "avez-vous"
+       ],
+       "« Comment allez-vous ? » est une question polie."
+      ],
+      [
+       "Je viens",
+       "France.",
+       "de",
+       [
+        "à",
+        "dans"
+       ],
+       "« Je viens de + pays » indique l'origine."
+      ]
+     ],
+     "questions": [
+      [
+       "Comment dit-on « thank you » en français ?",
+       [
+        "Merci",
+        "Bonjour",
+        "Au revoir"
+       ],
+       0,
+       "« Merci » exprime la gratitude."
+      ],
+      [
+       "Que dit-on quand on quitte quelqu'un ?",
+       [
+        "Au revoir",
+        "Bonjour",
+        "Enchanté"
+       ],
+       0,
+       "« Au revoir » est la salutation de départ."
+      ]
+     ]
+    },
+    {
+     "title": "Les nombres de 1 à 20",
+     "vocab": [
+      [
+       "un",
+       "le premier nombre, chiffre 1"
+      ],
+      [
+       "deux",
+       "le nombre après un, chiffre 2"
+      ],
+      [
+       "trois",
+       "le nombre après deux, chiffre 3"
+      ],
+      [
+       "cinq",
+       "le nombre après quatre, chiffre 5"
+      ],
+      [
+       "sept",
+       "le nombre après six, chiffre 7"
+      ],
+      [
+       "dix",
+       "le nombre après neuf, chiffre 10"
+      ]
+     ],
+     "sentences": [
+      [
+       "Deux plus trois font",
+       ".",
+       "cinq",
+       [
+        "six",
+        "quatre"
+       ],
+       "2 + 3 = 5, cinq."
+      ],
+      [
+       "J'ai",
+       "frères : Paul et Pierre.",
+       "deux",
+       [
+        "dix",
+        "trois"
+       ],
+       "Paul et Pierre : deux personnes."
+      ],
+      [
+       "La semaine a",
+       "jours.",
+       "sept",
+       [
+        "dix",
+        "trois"
+       ],
+       "Une semaine compte 7 jours."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel nombre vient après « six » ?",
+       [
+        "Sept",
+        "Cinq",
+        "Huit"
+       ],
+       0,
+       "L'ordre est : cinq, six, sept."
+      ],
+      [
+       "Comment écrit-on le nombre 3 ?",
+       [
+        "Trois",
+        "Treize",
+        "Trente"
+       ],
+       0,
+       "3 se dit « trois »."
+      ]
+     ]
+    },
+    {
+     "title": "La famille",
+     "vocab": [
+      [
+       "mère",
+       "la maman, la femme parente"
+      ],
+      [
+       "père",
+       "le papa, l'homme parent"
+      ],
+      [
+       "frère",
+       "un garçon qui a les mêmes parents que moi"
+      ],
+      [
+       "sœur",
+       "une fille qui a les mêmes parents que moi"
+      ],
+      [
+       "fils",
+       "un enfant de sexe masculin"
+      ],
+      [
+       "grands-parents",
+       "le père et la mère de mes parents"
+      ]
+     ],
+     "sentences": [
+      [
+       "La",
+       "de Marie s'appelle Sophie : c'est sa maman.",
+       "mère",
+       [
+        "sœur",
+        "fille"
+       ],
+       "La mère est la maman."
+      ],
+      [
+       "Mon",
+       "Paul a dix ans, c'est le frère de ma sœur.",
+       "frère",
+       [
+        "père",
+        "oncle"
+       ],
+       "Le frère est un garçon de la famille."
+      ],
+      [
+       "Mes",
+       "habitent à la campagne : ce sont les parents de mon père.",
+       "grands-parents",
+       [
+        "cousins",
+        "enfants"
+       ],
+       "Les grands-parents sont les parents des parents."
+      ]
+     ],
+     "questions": [
+      [
+       "Comment s'appelle la maman de ta mère ?",
+       [
+        "Ma grand-mère",
+        "Ma sœur",
+        "Ma tante"
+       ],
+       0,
+       "La mère de la mère est la grand-mère."
+      ],
+      [
+       "Le frère de mon père est...",
+       [
+        "Mon oncle",
+        "Mon cousin",
+        "Mon neveu"
+       ],
+       0,
+       "Le frère d'un parent est un oncle."
+      ]
+     ]
+    },
+    {
+     "title": "Les couleurs",
+     "vocab": [
+      [
+       "rouge",
+       "couleur du sang ou d'une tomate mûre"
+      ],
+      [
+       "bleu",
+       "couleur du ciel en plein jour"
+      ],
+      [
+       "vert",
+       "couleur de l'herbe et des feuilles"
+      ],
+      [
+       "jaune",
+       "couleur du soleil et du citron"
+      ],
+      [
+       "noir",
+       "couleur de la nuit sans lune"
+      ],
+      [
+       "blanc",
+       "couleur de la neige et du lait"
+      ]
+     ],
+     "sentences": [
+      [
+       "L'herbe est",
+       ".",
+       "verte",
+       [
+        "bleue",
+        "noire"
+       ],
+       "L'herbe est verte."
+      ],
+      [
+       "La neige est",
+       ".",
+       "blanche",
+       [
+        "verte",
+        "jaune"
+       ],
+       "La neige est blanche."
+      ],
+      [
+       "Le citron est",
+       ".",
+       "jaune",
+       [
+        "rouge",
+        "noir"
+       ],
+       "Le citron est jaune."
+      ]
+     ],
+     "questions": [
+      [
+       "De quelle couleur est le ciel quand il fait beau ?",
+       [
+        "Bleu",
+        "Vert",
+        "Noir"
+       ],
+       0,
+       "Le ciel est bleu quand il fait beau."
+      ],
+      [
+       "Quelle couleur obtient-on avec du rouge et du blanc ?",
+       [
+        "Rose",
+        "Vert",
+        "Gris"
+       ],
+       0,
+       "Rouge + blanc donnent le rose."
+      ]
+     ]
+    },
+    {
+     "title": "Les jours de la semaine",
+     "vocab": [
+      [
+       "lundi",
+       "le premier jour de la semaine de travail"
+      ],
+      [
+       "mercredi",
+       "le jour au milieu de la semaine"
+      ],
+      [
+       "vendredi",
+       "le dernier jour de la semaine de travail"
+      ],
+      [
+       "samedi",
+       "le premier jour du week-end"
+      ],
+      [
+       "dimanche",
+       "le jour de repos qui finit la semaine"
+      ],
+      [
+       "aujourd'hui",
+       "le jour où l'on est, maintenant"
+      ]
+     ],
+     "sentences": [
+      [
+       "",
+       "est le jour après mardi.",
+       "Mercredi",
+       [
+        "Lundi",
+        "Samedi"
+       ],
+       "Après mardi vient mercredi."
+      ],
+      [
+       "Le week-end commence",
+       "soir.",
+       "vendredi",
+       [
+        "lundi",
+        "mercredi"
+       ],
+       "En France, le week-end commence vendredi soir."
+      ],
+      [
+       "On ne travaille pas",
+       ".",
+       "dimanche",
+       [
+        "mardi",
+        "jeudi"
+       ],
+       "Dimanche est le jour de repos."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel jour vient après jeudi ?",
+       [
+        "Vendredi",
+        "Mardi",
+        "Lundi"
+       ],
+       0,
+       "L'ordre est : lundi, mardi, mercredi, jeudi, vendredi."
+      ],
+      [
+       "Quel jour est le premier du week-end ?",
+       [
+        "Samedi",
+        "Mercredi",
+        "Jeudi"
+       ],
+       0,
+       "Le week-end commence samedi."
+      ]
+     ]
+    },
+    {
+     "title": "Les objets de la classe",
+     "vocab": [
+      [
+       "livre",
+       "objet avec des pages que l'on lit"
+      ],
+      [
+       "crayon",
+       "outil en bois pour écrire ou dessiner"
+      ],
+      [
+       "table",
+       "meuble plat sur lequel on pose des objets"
+      ],
+      [
+       "chaise",
+       "meuble avec un dossier sur lequel on s'assoit"
+      ],
+      [
+       "cahier",
+       "ensemble de feuilles reliées pour écrire"
+      ],
+      [
+       "porte",
+       "ouverture que l'on pousse pour entrer ou sortir"
+      ]
+     ],
+     "sentences": [
+      [
+       "J'écris avec un",
+       ".",
+       "crayon",
+       [
+        "chaise",
+        "porte"
+       ],
+       "On écrit avec un crayon."
+      ],
+      [
+       "Je m'assois sur une",
+       ".",
+       "chaise",
+       [
+        "table",
+        "fenêtre"
+       ],
+       "On s'assoit sur une chaise."
+      ],
+      [
+       "Je lis mon",
+       "de français.",
+       "livre",
+       [
+        "mur",
+        "sol"
+       ],
+       "On lit dans un livre."
+      ]
+     ],
+     "questions": [
+      [
+       "Sur quoi écrit-on dans une classe ?",
+       [
+        "Un cahier",
+        "Une chaise",
+        "Une porte"
+       ],
+       0,
+       "On écrit dans un cahier."
+      ],
+      [
+       "Que pousse-t-on pour entrer dans une pièce ?",
+       [
+        "La porte",
+        "La table",
+        "Le cahier"
+       ],
+       0,
+       "On ouvre la porte pour entrer."
+      ]
+     ]
+    },
+    {
+     "title": "Les animaux",
+     "vocab": [
+      [
+       "chat",
+       "petit animal qui miaule et fait la chasse aux souris"
+      ],
+      [
+       "chien",
+       "animal fidèle qui aboie, meilleur ami de l'homme"
+      ],
+      [
+       "cheval",
+       "grand animal que l'on monte pour se déplacer"
+      ],
+      [
+       "oiseau",
+       "animal avec des ailes qui vole"
+      ],
+      [
+       "poisson",
+       "animal qui vit dans l'eau"
+      ],
+      [
+       "vache",
+       "grand animal de ferme qui donne du lait"
+      ]
+     ],
+     "sentences": [
+      [
+       "Le",
+       "miaule dans le jardin.",
+       "chat",
+       [
+        "chien",
+        "vache"
+       ],
+       "Seul le chat miaule."
+      ],
+      [
+       "Le",
+       "aboie quand un inconnu arrive.",
+       "chien",
+       [
+        "chat",
+        "poisson"
+       ],
+       "Le chien aboie."
+      ],
+      [
+       "La",
+       "donne du lait à la ferme.",
+       "vache",
+       [
+        "cheval",
+        "oiseau"
+       ],
+       "La vache donne du lait."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel animal vole ?",
+       [
+        "L'oiseau",
+        "Le poisson",
+        "La vache"
+       ],
+       0,
+       "L'oiseau vole grâce à ses ailes."
+      ],
+      [
+       "Quel animal vit dans l'eau ?",
+       [
+        "Le poisson",
+        "Le cheval",
+        "Le chat"
+       ],
+       0,
+       "Le poisson vit dans l'eau."
+      ]
+     ]
+    },
+    {
+     "title": "La nourriture",
+     "vocab": [
+      [
+       "pain",
+       "aliment de base que l'on achète à la boulangerie"
+      ],
+      [
+       "eau",
+       "liquide que l'on boit quand on a soif"
+      ],
+      [
+       "pomme",
+       "fruit rond, rouge ou vert"
+      ],
+      [
+       "fromage",
+       "aliment fait avec du lait"
+      ],
+      [
+       "riz",
+       "grain blanc que l'on mange souvent en plat chaud"
+      ],
+      [
+       "lait",
+       "boisson blanche que donne la vache"
+      ]
+     ],
+     "sentences": [
+      [
+       "Le matin, je mange du",
+       "avec de la confiture.",
+       "pain",
+       [
+        "sable",
+        "bois"
+       ],
+       "On mange du pain le matin."
+      ],
+      [
+       "J'ai soif : je bois de l'",
+       ".",
+       "eau",
+       [
+        "pain",
+        "riz"
+       ],
+       "On boit de l'eau quand on a soif."
+      ],
+      [
+       "La",
+       "est un fruit, pas un légume.",
+       "pomme",
+       [
+        "carotte",
+        "pomme de terre"
+       ],
+       "La pomme est un fruit."
+      ]
+     ],
+     "questions": [
+      [
+       "Où achète-t-on du pain ?",
+       [
+        "À la boulangerie",
+        "À la pharmacie",
+        "À la librairie"
+       ],
+       0,
+       "La boulangerie vend du pain."
+      ],
+      [
+       "Que donne la vache ?",
+       [
+        "Du lait",
+        "Du miel",
+        "Des œufs"
+       ],
+       0,
+       "La vache donne du lait."
+      ]
+     ]
+    },
+    {
+     "title": "Les verbes être et avoir",
+     "vocab": [
+      [
+       "être",
+       "verbe d'état : je suis, tu es, il est"
+      ],
+      [
+       "avoir",
+       "verbe de possession : j'ai, tu as, il a"
+      ],
+      [
+       "je suis",
+       "forme de « être » à la première personne"
+      ],
+      [
+       "tu es",
+       "forme de « être » à la deuxième personne"
+      ],
+      [
+       "j'ai",
+       "forme de « avoir » à la première personne"
+      ],
+      [
+       "il y a",
+       "expression pour dire qu'une chose existe"
+      ]
+     ],
+     "sentences": [
+      [
+       "Je",
+       "étudiant.",
+       "suis",
+       [
+        "ai",
+        "vais"
+       ],
+       "« Je suis » + métier ou état."
+      ],
+      [
+       "Elle",
+       "deux frères.",
+       "a",
+       [
+        "est",
+        "va"
+       ],
+       "« Avoir » pour la possession : elle a."
+      ],
+      [
+       "",
+       "un livre sur la table.",
+       "Il y a",
+       [
+        "Il est",
+        "Il a"
+       ],
+       "« Il y a » indique l'existence."
+      ]
+     ],
+     "questions": [
+      [
+       "Comment dit-on « I am » en français ?",
+       [
+        "Je suis",
+        "J'ai",
+        "Je vais"
+       ],
+       0,
+       "« Je suis » correspond à « I am »."
+      ],
+      [
+       "« Nous avons » signifie...",
+       [
+        "We have",
+        "We are",
+        "We go"
+       ],
+       0,
+       "« Nous avons » = we have."
+      ]
+     ]
+    },
+    {
+     "title": "Les articles : le, la, les",
+     "vocab": [
+      [
+       "le",
+       "article masculin singulier : le livre"
+      ],
+      [
+       "la",
+       "article féminin singulier : la table"
+      ],
+      [
+       "les",
+       "article pluriel pour masculin et féminin : les livres"
+      ],
+      [
+       "un",
+       "article indéfini masculin : un chat"
+      ],
+      [
+       "une",
+       "article indéfini féminin : une pomme"
+      ],
+      [
+       "des",
+       "article indéfini pluriel : des chiens"
+      ]
+     ],
+     "sentences": [
+      [
+       "",
+       "table est grande.",
+       "La",
+       [
+        "Le",
+        "Les"
+       ],
+       "Table est féminin : la table."
+      ],
+      [
+       "Je mange",
+       "pomme.",
+       "une",
+       [
+        "un",
+        "des"
+       ],
+       "Une pomme : féminin singulier indéfini."
+      ],
+      [
+       "",
+       "enfants jouent dans le parc.",
+       "Les",
+       [
+        "La",
+        "Le"
+       ],
+       "Enfants est pluriel : les enfants."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel article convient : « ___ chat » ?",
+       [
+        "Le",
+        "La",
+        "Les"
+       ],
+       0,
+       "Chat est masculin singulier : le chat."
+      ],
+      [
+       "Quel est le pluriel de « une pomme » ?",
+       [
+        "Des pommes",
+        "La pomme",
+        "Un pommes"
+       ],
+       0,
+       "Le pluriel de « une » est « des »."
+      ]
+     ]
+    },
+    {
+     "title": "Les lieux de la ville",
+     "vocab": [
+      [
+       "maison",
+       "bâtiment où l'on habite"
+      ],
+      [
+       "école",
+       "lieu où les enfants apprennent"
+      ],
+      [
+       "magasin",
+       "lieu où l'on achète des choses"
+      ],
+      [
+       "parc",
+       "espace vert avec des arbres où l'on se promène"
+      ],
+      [
+       "rue",
+       "voie entre les maisons où passent les voitures"
+      ],
+      [
+       "hôpital",
+       "lieu où l'on soigne les malades"
+      ]
+     ],
+     "sentences": [
+      [
+       "Les enfants apprennent à l'",
+       ".",
+       "école",
+       [
+        "magasin",
+        "rue"
+       ],
+       "On apprend à l'école."
+      ],
+      [
+       "Je me promène dans le",
+       ".",
+       "parc",
+       [
+        "magasin",
+        "lit"
+       ],
+       "On se promène dans un parc."
+      ],
+      [
+       "J'achète du pain au",
+       "du coin.",
+       "magasin",
+       [
+        "hôpital",
+        "toit"
+       ],
+       "On achète au magasin."
+      ]
+     ],
+     "questions": [
+      [
+       "Où va-t-on quand on est malade ?",
+       [
+        "À l'hôpital",
+        "À l'école",
+        "Au parc"
+       ],
+       0,
+       "L'hôpital soigne les malades."
+      ],
+      [
+       "Où habitent les gens ?",
+       [
+        "Dans une maison",
+        "Dans un crayon",
+        "Dans un livre"
+       ],
+       0,
+       "On habite dans une maison."
+      ]
+     ]
+    },
+    {
+     "title": "Poser des questions simples",
+     "vocab": [
+      [
+       "qui",
+       "mot interrogatif pour une personne"
+      ],
+      [
+       "quoi",
+       "mot interrogatif pour une chose"
+      ],
+      [
+       "où",
+       "mot interrogatif pour un lieu"
+      ],
+      [
+       "quand",
+       "mot interrogatif pour un moment"
+      ],
+      [
+       "comment",
+       "mot interrogatif pour une manière"
+      ],
+      [
+       "pourquoi",
+       "mot interrogatif pour une cause"
+      ]
+     ],
+     "sentences": [
+      [
+       "",
+       "habites-tu ? À Paris.",
+       "Où",
+       [
+        "Quand",
+        "Comment"
+       ],
+       "« Où » demande un lieu."
+      ],
+      [
+       "",
+       "viens-tu ? Ce matin.",
+       "Quand",
+       [
+        "Où",
+        "Qui"
+       ],
+       "« Quand » demande un moment."
+      ],
+      [
+       "",
+       "est ton ami ? C'est Paul.",
+       "Qui",
+       [
+        "Quoi",
+        "Où"
+       ],
+       "« Qui » demande une personne."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel mot demande la manière ?",
+       [
+        "Comment",
+        "Quand",
+        "Où"
+       ],
+       0,
+       "« Comment » demande la manière."
+      ],
+      [
+       "« Pourquoi » sert à demander...",
+       [
+        "la raison",
+        "le lieu",
+        "la personne"
+       ],
+       0,
+       "« Pourquoi » demande la cause."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1",
+   "name": "Niveau 2 · A1",
+   "description": "Débutant : vie quotidienne, verbes essentiels, présent simple.",
+   "steps": [
+    {
+     "title": "Les mois et les saisons",
+     "vocab": [
+      [
+       "janvier",
+       "le premier mois de l'année"
+      ],
+      [
+       "juillet",
+       "le septième mois, en plein été"
+      ],
+      [
+       "printemps",
+       "saison des fleurs, après l'hiver"
+      ],
+      [
+       "été",
+       "saison chaude avec de longues journées"
+      ],
+      [
+       "automne",
+       "saison où les feuilles tombent"
+      ],
+      [
+       "hiver",
+       "saison froide où il peut neiger"
+      ]
+     ],
+     "sentences": [
+      [
+       "Noël est en",
+       ".",
+       "décembre",
+       [
+        "juin",
+        "mars"
+       ],
+       "Noël est le 25 décembre."
+      ],
+      [
+       "Les feuilles tombent en",
+       ".",
+       "automne",
+       [
+        "été",
+        "printemps"
+       ],
+       "En automne, les feuilles tombent."
+      ],
+      [
+       "Il fait chaud en",
+       ".",
+       "été",
+       [
+        "hiver",
+        "automne"
+       ],
+       "L'été est la saison chaude."
+      ]
+     ],
+     "questions": [
+      [
+       "Quelle saison vient après l'hiver ?",
+       [
+        "Le printemps",
+        "L'automne",
+        "L'été"
+       ],
+       0,
+       "L'ordre est : hiver, printemps, été, automne."
+      ],
+      [
+       "Quel est le premier mois de l'année ?",
+       [
+        "Janvier",
+        "Juin",
+        "Décembre"
+       ],
+       0,
+       "L'année commence en janvier."
+      ]
+     ]
+    },
+    {
+     "title": "L'heure et la journée",
+     "vocab": [
+      [
+       "matin",
+       "moment du réveil, avant midi"
+      ],
+      [
+       "midi",
+       "le milieu du jour, douze heures"
+      ],
+      [
+       "après-midi",
+       "le moment entre midi et le soir"
+      ],
+      [
+       "soir",
+       "moment où l'on dîne, avant la nuit"
+      ],
+      [
+       "nuit",
+       "moment sombre où l'on dort"
+      ],
+      [
+       "minuit",
+       "douze heures après midi, le milieu de la nuit"
+      ]
+     ],
+     "sentences": [
+      [
+       "Je prends mon petit-déjeuner le",
+       ".",
+       "matin",
+       [
+        "nuit",
+        "soir"
+       ],
+       "Le petit-déjeuner est le matin."
+      ],
+      [
+       "Le soleil se couche le",
+       ".",
+       "soir",
+       [
+        "matin",
+        "midi"
+       ],
+       "Le soleil se couche le soir."
+      ],
+      [
+       "Il est",
+       ": c'est le milieu de la nuit.",
+       "minuit",
+       [
+        "midi",
+        "matin"
+       ],
+       "Minuit est à zéro heure."
+      ]
+     ],
+     "questions": [
+      [
+       "À quelle heure mange-t-on le déjeuner ?",
+       [
+        "À midi",
+        "À minuit",
+        "Le matin"
+       ],
+       0,
+       "On déjeune vers midi."
+      ],
+      [
+       "Que fait-on la nuit ?",
+       [
+        "On dort",
+        "On va à l'école",
+        "On déjeune"
+       ],
+       0,
+       "La nuit, on dort."
+      ]
+     ]
+    },
+    {
+     "title": "Les vêtements",
+     "vocab": [
+      [
+       "chemise",
+       "vêtement à manches et à boutons pour le haut du corps"
+      ],
+      [
+       "pantalon",
+       "vêtement qui couvre les jambes"
+      ],
+      [
+       "chaussures",
+       "ce que l'on met aux pieds pour marcher"
+      ],
+      [
+       "manteau",
+       "grand vêtement chaud que l'on met par-dessus en hiver"
+      ],
+      [
+       "chapeau",
+       "ce que l'on met sur la tête"
+      ],
+      [
+       "robe",
+       "vêtement d'une seule pièce pour les femmes"
+      ]
+     ],
+     "sentences": [
+      [
+       "En hiver, je mets mon",
+       "pour avoir chaud.",
+       "manteau",
+       [
+        "maillot",
+        "chapeau"
+       ],
+       "Le manteau protège du froid."
+      ],
+      [
+       "Je mets mes",
+       "avant de sortir.",
+       "chaussures",
+       [
+        "couteaux",
+        "livres"
+       ],
+       "On met des chaussures aux pieds."
+      ],
+      [
+       "Elle porte une belle",
+       "rouge.",
+       "robe",
+       [
+        "pantalon",
+        "chaussette"
+       ],
+       "La robe est un vêtement féminin."
+      ]
+     ],
+     "questions": [
+      [
+       "Que met-on sur la tête ?",
+       [
+        "Un chapeau",
+        "Un pantalon",
+        "Des chaussettes"
+       ],
+       0,
+       "Le chapeau se met sur la tête."
+      ],
+      [
+       "Que met-on en hiver pour ne pas avoir froid ?",
+       [
+        "Un manteau",
+        "Un short",
+        "Un maillot de bain"
+       ],
+       0,
+       "Le manteau tient chaud."
+      ]
+     ]
+    },
+    {
+     "title": "Le corps humain",
+     "vocab": [
+      [
+       "tête",
+       "partie du corps qui contient le cerveau"
+      ],
+      [
+       "main",
+       "partie du corps avec cinq doigts"
+      ],
+      [
+       "pied",
+       "partie du corps qui touche le sol quand on marche"
+      ],
+      [
+       "yeux",
+       "organes avec lesquels on voit"
+      ],
+      [
+       "bouche",
+       "partie du visage avec laquelle on mange et parle"
+      ],
+      [
+       "dos",
+       "partie du corps derrière, entre les épaules"
+      ]
+     ],
+     "sentences": [
+      [
+       "Je vois avec mes",
+       ".",
+       "yeux",
+       [
+        "pieds",
+        "dos"
+       ],
+       "On voit avec les yeux."
+      ],
+      [
+       "Je tiens le stylo avec ma",
+       ".",
+       "main",
+       [
+        "oreille",
+        "genou"
+       ],
+       "On tient les objets avec la main."
+      ],
+      [
+       "Je marche avec mes",
+       ".",
+       "pieds",
+       [
+        "mains",
+        "dents"
+       ],
+       "On marche avec les pieds."
+      ]
+     ],
+     "questions": [
+      [
+       "Avec quel organe entend-on ?",
+       [
+        "Les oreilles",
+        "Les yeux",
+        "Les mains"
+       ],
+       0,
+       "On entend avec les oreilles."
+      ],
+      [
+       "Combien de doigts a une main ?",
+       [
+        "Cinq",
+        "Trois",
+        "Dix"
+       ],
+       0,
+       "Une main a cinq doigts."
+      ]
+     ]
+    },
+    {
+     "title": "Les métiers",
+     "vocab": [
+      [
+       "médecin",
+       "personne qui soigne les malades"
+      ],
+      [
+       "professeur",
+       "personne qui enseigne aux élèves"
+      ],
+      [
+       "boulanger",
+       "personne qui fabrique et vend le pain"
+      ],
+      [
+       "pompier",
+       "personne qui éteint les incendies"
+      ],
+      [
+       "facteur",
+       "personne qui distribue le courrier"
+      ],
+      [
+       "avocat",
+       "personne qui défend les gens devant la justice"
+      ]
+     ],
+     "sentences": [
+      [
+       "Le",
+       "éteint les feux.",
+       "pompier",
+       [
+        "boulanger",
+        "facteur"
+       ],
+       "Le pompier combat les incendies."
+      ],
+      [
+       "La",
+       "distribue les lettres.",
+       "factrice",
+       [
+        "dentiste",
+        "coiffeuse"
+       ],
+       "Le facteur ou la factrice distribue le courrier."
+      ],
+      [
+       "Le",
+       "fait du pain chaque nuit.",
+       "boulanger",
+       [
+        "médecin",
+        "juge"
+       ],
+       "Le boulanger fait le pain."
+      ]
+     ],
+     "questions": [
+      [
+       "Qui soigne les malades ?",
+       [
+        "Le médecin",
+        "Le boulanger",
+        "Le facteur"
+       ],
+       0,
+       "Le médecin soigne les malades."
+      ],
+      [
+       "Qui enseigne aux élèves ?",
+       [
+        "Le professeur",
+        "Le pompier",
+        "L'avocat"
+       ],
+       0,
+       "Le professeur enseigne."
+      ]
+     ]
+    },
+    {
+     "title": "Les verbes en -er au présent",
+     "vocab": [
+      [
+       "parler",
+       "dire des mots, communiquer"
+      ],
+      [
+       "manger",
+       "prendre de la nourriture"
+      ],
+      [
+       "chanter",
+       "produire des sons musicaux avec la voix"
+      ],
+      [
+       "danser",
+       "bouger son corps en suivant un rythme"
+      ],
+      [
+       "travailler",
+       "faire son métier ou une tâche"
+      ],
+      [
+       "regarder",
+       "diriger ses yeux vers quelque chose"
+      ]
+     ],
+     "sentences": [
+      [
+       "Nous",
+       "français tous les jours.",
+       "parlons",
+       [
+        "parlez",
+        "parle"
+       ],
+       "Avec « nous » : -ons (nous parlons)."
+      ],
+      [
+       "Vous",
+       "une pomme.",
+       "mangez",
+       [
+        "mange",
+        "mangeons"
+       ],
+       "Avec « vous » : -ez (vous mangez)."
+      ],
+      [
+       "Elles",
+       "une chanson.",
+       "chantent",
+       [
+        "chante",
+        "chantez"
+       ],
+       "Avec « elles » : -ent (elles chantent)."
+      ]
+     ],
+     "questions": [
+      [
+       "Conjuguez : « je ___ au football » (jouer)",
+       [
+        "joue",
+        "joues",
+        "jouent"
+       ],
+       0,
+       "Avec « je » : -e (je joue)."
+      ],
+      [
+       "Conjuguez : « ils ___ la télé » (regarder)",
+       [
+        "regardent",
+        "regarde",
+        "regardons"
+       ],
+       0,
+       "Avec « ils » : -ent (ils regardent)."
+      ]
+     ]
+    },
+    {
+     "title": "Les verbes aller, faire, prendre",
+     "vocab": [
+      [
+       "aller",
+       "se déplacer vers un lieu : je vais"
+      ],
+      [
+       "faire",
+       "réaliser une action : je fais"
+      ],
+      [
+       "prendre",
+       "saisir ou choisir : je prends"
+      ],
+      [
+       "venir",
+       "arriver vers le lieu où l'on est : je viens"
+      ],
+      [
+       "pouvoir",
+       "avoir la capacité : je peux"
+      ],
+      [
+       "vouloir",
+       "avoir l'intention : je veux"
+      ]
+     ],
+     "sentences": [
+      [
+       "Je",
+       "à l'école en bus.",
+       "vais",
+       [
+        "va",
+        "allons"
+       ],
+       "Aller : je vais, tu vas, il va."
+      ],
+      [
+       "Que",
+       "-tu ce soir ? Je fais mes devoirs.",
+       "fais",
+       [
+        "fait",
+        "faites"
+       ],
+       "Faire : je fais, tu fais, il fait."
+      ],
+      [
+       "Elle",
+       "le train de huit heures.",
+       "prend",
+       [
+        "prenons",
+        "prenez"
+       ],
+       "Prendre : elle prend."
+      ]
+     ],
+     "questions": [
+      [
+       "Conjuguez : « nous ___ au cinéma » (aller)",
+       [
+        "allons",
+        "allez",
+        "vont"
+       ],
+       0,
+       "Aller : nous allons."
+      ],
+      [
+       "Conjuguez : « je ___ un café » (prendre)",
+       [
+        "prends",
+        "prend",
+        "prennent"
+       ],
+       0,
+       "Prendre : je prends."
+      ]
+     ]
+    },
+    {
+     "title": "La maison",
+     "vocab": [
+      [
+       "cuisine",
+       "pièce où l'on prépare les repas"
+      ],
+      [
+       "chambre",
+       "pièce où l'on dort"
+      ],
+      [
+       "salon",
+       "pièce où l'on se détend et reçoit des invités"
+      ],
+      [
+       "salle de bains",
+       "pièce avec la douche ou le bain"
+      ],
+      [
+       "fenêtre",
+       "ouverture vitrée qui laisse passer la lumière"
+      ],
+      [
+       "lit",
+       "meuble sur lequel on dort"
+      ]
+     ],
+     "sentences": [
+      [
+       "Je prépare le dîner dans la",
+       ".",
+       "cuisine",
+       [
+        "chambre",
+        "garage"
+       ],
+       "On cuisine dans la cuisine."
+      ],
+      [
+       "Je dors dans ma",
+       ".",
+       "chambre",
+       [
+        "cuisine",
+        "jardin"
+       ],
+       "On dort dans la chambre."
+      ],
+      [
+       "Je me douche dans la salle de",
+       ".",
+       "bains",
+       [
+        "jeux",
+        "classe"
+       ],
+       "La salle de bains contient la douche."
+      ]
+     ],
+     "questions": [
+      [
+       "Dans quelle pièce y a-t-il le lit ?",
+       [
+        "La chambre",
+        "La cuisine",
+        "Le salon"
+       ],
+       0,
+       "Le lit est dans la chambre."
+      ],
+      [
+       "Que fait-on dans le salon ?",
+       [
+        "On se repose",
+        "On prend une douche",
+        "On range la voiture"
+       ],
+       0,
+       "Le salon sert à se détendre."
+      ]
+     ]
+    },
+    {
+     "title": "Les repas",
+     "vocab": [
+      [
+       "petit-déjeuner",
+       "premier repas du matin"
+      ],
+      [
+       "déjeuner",
+       "repas du milieu de la journée"
+      ],
+      [
+       "dîner",
+       "repas du soir"
+      ],
+      [
+       "couverts",
+       "ensemble fourchette, couteau et cuillère"
+      ],
+      [
+       "assiette",
+       "plat rond individuel dans lequel on sert la nourriture"
+      ],
+      [
+       "verre",
+       "récipient dans lequel on boit"
+      ]
+     ],
+     "sentences": [
+      [
+       "Le matin, je prends mon",
+       ".",
+       "petit-déjeuner",
+       [
+        "dîner",
+        "goûter"
+       ],
+       "Le premier repas est le petit-déjeuner."
+      ],
+      [
+       "Je coupe la viande avec mon",
+       ".",
+       "couteau",
+       [
+        "verre",
+        "serviette"
+       ],
+       "On coupe avec le couteau."
+      ],
+      [
+       "Je bois de l'eau dans un",
+       ".",
+       "verre",
+       [
+        "assiette",
+        "couteau"
+       ],
+       "On boit dans un verre."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel est le repas du soir ?",
+       [
+        "Le dîner",
+        "Le déjeuner",
+        "Le petit-déjeuner"
+       ],
+       0,
+       "Le dîner est le repas du soir."
+      ],
+      [
+       "Avec quoi boit-on ?",
+       [
+        "Un verre",
+        "Une assiette",
+        "Une fourchette"
+       ],
+       0,
+       "On boit dans un verre."
+      ]
+     ]
+    },
+    {
+     "title": "Les transports",
+     "vocab": [
+      [
+       "voiture",
+       "véhicule à quatre roues conduits par un chauffeur"
+      ],
+      [
+       "bus",
+       "grand véhicule qui suit une ligne et transporte des passagers"
+      ],
+      [
+       "train",
+       "véhicule sur rails qui relie les villes"
+      ],
+      [
+       "vélo",
+       "véhicule à deux roues que l'on fait avancer en pédalant"
+      ],
+      [
+       "avion",
+       "engin qui vole et transporte des passagers loin"
+      ],
+      [
+       "métro",
+       "train souterrain des grandes villes"
+      ]
+     ],
+     "sentences": [
+      [
+       "Je vais au travail en",
+       ": je pédale.",
+       "vélo",
+       [
+        "train",
+        "avion"
+       ],
+       "On pédale avec un vélo."
+      ],
+      [
+       "L'",
+       "Paris-Lyon part à huit heures.",
+       "train",
+       [
+        "vélo",
+        "bateau"
+       ],
+       "Le train relie les villes sur rails."
+      ],
+      [
+       "Pour aller en Amérique, je prends l'",
+       ".",
+       "avion",
+       [
+        "bus",
+        "métro"
+       ],
+       "L'avion traverse les océans."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel transport roule sur les rails ?",
+       [
+        "Le train",
+        "Le vélo",
+        "La voiture"
+       ],
+       0,
+       "Le train roule sur des rails."
+      ],
+      [
+       "Quel est le train souterrain ?",
+       [
+        "Le métro",
+        "Le tramway aérien",
+        "Le bateau"
+       ],
+       0,
+       "Le métro circule sous terre."
+      ]
+     ]
+    },
+    {
+     "title": "La météo",
+     "vocab": [
+      [
+       "soleil",
+       "astre qui éclaire et réchauffe le ciel"
+      ],
+      [
+       "pluie",
+       "eau qui tombe du ciel"
+      ],
+      [
+       "neige",
+       "glace blanche qui tombe quand il fait très froid"
+      ],
+      [
+       "vent",
+       "air qui bouge et fait voler les feuilles"
+      ],
+      [
+       "nuage",
+       "masse blanche ou grise dans le ciel"
+      ],
+      [
+       "orage",
+       "phénomène avec pluie, vent et éclairs"
+      ]
+     ],
+     "sentences": [
+      [
+       "Aujourd'hui, il y a du",
+       ": prends ton parapluie.",
+       "pluie",
+       [
+        "soleil",
+        "brouillard"
+       ],
+       "Le parapluie protège de la pluie."
+      ],
+      [
+       "En hiver, il",
+       "souvent en montagne.",
+       "neige",
+       [
+        "pleut chaud",
+        "soleille"
+       ],
+       "Il neige en hiver."
+      ],
+      [
+       "Il fait beau : le",
+       "brille.",
+       "soleil",
+       [
+        "orage",
+        "nuage"
+       ],
+       "Quand il fait beau, le soleil brille."
+      ]
+     ],
+     "questions": [
+      [
+       "Que prend-on quand il pleut ?",
+       [
+        "Un parapluie",
+        "Des lunettes de soleil",
+        "Une écharpe mouillée"
+       ],
+       0,
+       "Le parapluie sert sous la pluie."
+      ],
+      [
+       "Quand y a-t-il des éclairs ?",
+       [
+        "Pendant l'orage",
+        "Quand il fait beau",
+        "Quand il neige"
+       ],
+       0,
+       "L'orage apporte éclairs et tonnerre."
+      ]
+     ]
+    },
+    {
+     "title": "Les loisirs",
+     "vocab": [
+      [
+       "lire",
+       "découvrir un texte avec les yeux"
+      ],
+      [
+       "nager",
+       "se déplacer dans l'eau"
+      ],
+      [
+       "courir",
+       "aller vite avec ses jambes"
+      ],
+      [
+       "peindre",
+       "faire un tableau avec des couleurs"
+      ],
+      [
+       "jouer",
+       "s'amuser ou pratiquer un jeu"
+      ],
+      [
+       "se promener",
+       "marcher pour le plaisir"
+      ]
+     ],
+     "sentences": [
+      [
+       "J'aime",
+       "au parc le dimanche.",
+       "me promener",
+       [
+        "me coucher",
+        "travailler"
+       ],
+       "Se promener est un loisir tranquille."
+      ],
+      [
+       "Elle",
+       "dans la piscine.",
+       "nage",
+       [
+        "vole",
+        "écrit"
+       ],
+       "On nage dans l'eau."
+      ],
+      [
+       "Nous",
+       "aux échecs ensemble.",
+       "jouons",
+       [
+        "lisons",
+        "nageons"
+       ],
+       "On joue à un jeu : jouons."
+      ]
+     ],
+     "questions": [
+      [
+       "Que fait-on dans une piscine ?",
+       [
+        "On nage",
+        "On peint",
+        "On dort"
+       ],
+       0,
+       "On nage dans une piscine."
+      ],
+      [
+       "Que fait un artiste avec des couleurs ?",
+       [
+        "Il peint",
+        "Il court",
+        "Il nage"
+       ],
+       0,
+       "Le peintre peint des tableaux."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "name": "Niveau 3 · B1",
+   "description": "Intermédiaire : temps du passé, opinions, société et médias.",
+   "steps": [
+    {
+     "title": "Le passé composé",
+     "vocab": [
+      [
+       "passé composé",
+       "temps du passé : avoir/être + participe passé"
+      ],
+      [
+       "participe passé",
+       "forme du verbe : mangé, fini, pris, venu"
+      ],
+      [
+       "hier",
+       "le jour précédant aujourd'hui"
+      ],
+      [
+       "déjà",
+       "indique que quelque chose s'est produit plus tôt"
+      ],
+      [
+       "hier soir",
+       "le moment du soir précédent"
+      ],
+      [
+       "tout à l'heure",
+       "il y a peu de temps ou dans peu de temps"
+      ]
+     ],
+     "sentences": [
+      [
+       "Hier, j'",
+       "allé au cinéma.",
+       "suis",
+       [
+        "ai",
+        "es"
+       ],
+       "Aller se conjugue avec « être » : je suis allé."
+      ],
+      [
+       "Elle a",
+       "une lettre à sa mère.",
+       "écrit",
+       [
+        "écrivait",
+        "écrira"
+       ],
+       "Passé composé : avoir + participe passé (écrit)."
+      ],
+      [
+       "Nous sommes",
+       "s à huit heures.",
+       "levé",
+       [
+        "lever",
+        "levons"
+       ],
+       "Avec « être », le participe s'accorde : levés."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel auxiliaire avec « partir » au passé composé ?",
+       [
+        "Être",
+        "Avoir",
+        "Faire"
+       ],
+       0,
+       "Partir se conjugue avec « être » : je suis parti."
+      ],
+      [
+       "« Nous avons mangé » est au...",
+       [
+        "passé composé",
+        "présent",
+        "futur"
+       ],
+       0,
+       "Avoir + participe passé = passé composé."
+      ]
+     ]
+    },
+    {
+     "title": "L'imparfait",
+     "vocab": [
+      [
+       "imparfait",
+       "temps du passé qui décrit une action en cours ou une habitude"
+      ],
+      [
+       "avant",
+       "indique un moment antérieur"
+      ],
+      [
+       "chaque jour",
+       "exprime la répétition, l'habitude"
+      ],
+      [
+       "autrefois",
+       "dans le passé, il y a longtemps"
+      ],
+      [
+       "pendant que",
+       "indique deux actions simultanées"
+      ],
+      [
+       "toujours",
+       "indique une continuité dans le temps"
+      ]
+     ],
+     "sentences": [
+      [
+       "Quand j'étais petit, je",
+       "au parc chaque jour.",
+       "jouais",
+       [
+        "ai joué",
+        "jouerai"
+       ],
+       "Habitude dans le passé : imparfait (jouais)."
+      ],
+      [
+       "Il",
+       "beau quand nous sommes partis.",
+       "faisait",
+       [
+        "a fait",
+        "fera"
+       ],
+       "Description en arrière-plan : imparfait."
+      ],
+      [
+       "Pendant qu'elle lisait, je",
+       "de la musique.",
+       "écoutais",
+       [
+        "ai écouté",
+        "écoute"
+       ],
+       "Deux actions simultanées : imparfait des deux côtés."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel temps exprime une habitude dans le passé ?",
+       [
+        "L'imparfait",
+        "Le passé composé",
+        "Le futur"
+       ],
+       0,
+       "L'imparfait exprime l'habitude : je jouais."
+      ],
+      [
+       "« Il faisait froid » décrit...",
+       [
+        "une situation en arrière-plan",
+        "une action brève",
+        "un ordre"
+       ],
+       0,
+       "L'imparfait peint le décor du récit."
+      ]
+     ]
+    },
+    {
+     "title": "Passé composé ou imparfait",
+     "vocab": [
+      [
+       "action brève",
+       "action ponctuelle qui se produit une fois"
+      ],
+      [
+       "arrière-plan",
+       "cadre ou décor du récit"
+      ],
+      [
+       "soudain",
+       "indique un événement qui arrive brusquement"
+      ],
+      [
+       "soudainement",
+       "de manière soudaine, sans prévenir"
+      ],
+      [
+       "d'habitude",
+       "exprime ce qui se passe en général"
+      ],
+      [
+       "tout d'un coup",
+       "brusquement, sans prévenir"
+      ]
+     ],
+     "sentences": [
+      [
+       "Je lisais quand le téléphone a",
+       ".",
+       "sonné",
+       [
+        "sonnait",
+        "sonnera"
+       ],
+       "Action brève qui interrompt : passé composé."
+      ],
+      [
+       "Tout à coup, il",
+       "à pleuvoir.",
+       "s'est mis",
+       [
+        "se mettait",
+        "se met"
+       ],
+       "Événement soudain : passé composé."
+      ],
+      [
+       "D'habitude, nous",
+       "au bord du lac.",
+       "marchions",
+       [
+        "avons marché",
+        "marcherons"
+       ],
+       "Habitude : imparfait."
+      ]
+     ],
+     "questions": [
+      [
+       "« Soudain, la porte s'est ouverte » : pourquoi le passé composé ?",
+       [
+        "Action brève et soudaine",
+        "Habitude",
+        "Description"
+       ],
+       0,
+       "Une action ponctuelle s'exprime au passé composé."
+      ],
+      [
+       "Quelle expression appelle l'imparfait ?",
+       [
+        "D'habitude",
+        "Soudain",
+        "Tout d'un coup"
+       ],
+       0,
+       "« D'habitude » marque la répétition : imparfait."
+      ]
+     ]
+    },
+    {
+     "title": "Le futur simple",
+     "vocab": [
+      [
+       "futur simple",
+       "temps qui exprime une action à venir : je parlerai"
+      ],
+      [
+       "demain",
+       "le jour qui suit aujourd'hui"
+      ],
+      [
+       "bientôt",
+       "dans peu de temps"
+      ],
+      [
+       "l'année prochaine",
+       "l'année qui vient après celle-ci"
+      ],
+      [
+       "prévoir",
+       "anticiper ce qui va arriver"
+      ],
+      [
+       "dans trois jours",
+       "après un délai de trois jours"
+      ]
+     ],
+     "sentences": [
+      [
+       "Demain, nous",
+       "au musée.",
+       "irons",
+       [
+        "allons",
+        "irions"
+       ],
+       "Futur de « aller » : nous irons."
+      ],
+      [
+       "Tu",
+       "tes résultats la semaine prochaine.",
+       "recevras",
+       [
+        "reçois",
+        "recevrais"
+       ],
+       "Futur de « recevoir » : tu recevras."
+      ],
+      [
+       "Quand il arrivera, je",
+       "heureux.",
+       "serai",
+       [
+        "suis",
+        "serais"
+       ],
+       "Futur de « être » : je serai."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel est le futur de « être » : « je ___ » ?",
+       [
+        "serai",
+        "suis",
+        "serais"
+       ],
+       0,
+       "Futur simple : je serai."
+      ],
+      [
+       "« Si tu viens, je ___ content » (être, futur) :",
+       [
+        "serai",
+        "étais",
+        "serais"
+       ],
+       0,
+       "Si + présent → futur : je serai."
+      ]
+     ]
+    },
+    {
+     "title": "Les pronoms compléments",
+     "vocab": [
+      [
+       "le/la/les",
+       "pronoms compléments directs : je le vois"
+      ],
+      [
+       "lui/leur",
+       "pronoms compléments indirects : je lui parle"
+      ],
+      [
+       "y",
+       "remplace un lieu ou une chose : j'y vais"
+      ],
+      [
+       "en",
+       "remplace une quantité ou « de + chose » : j'en veux"
+      ],
+      [
+       "me/te/nous/vous",
+       "pronoms réfléchis ou compléments directs"
+      ],
+      [
+       "place du pronom",
+       "avant le verbe : je le vois"
+      ]
+     ],
+     "sentences": [
+      [
+       "Tu vois Marie ? — Oui, je",
+       "vois.",
+       "la",
+       [
+        "lui",
+        "le"
+       ],
+       "Marie, complément direct féminin : la."
+      ],
+      [
+       "Tu parles à tes parents ? — Oui, je",
+       "parle.",
+       "leur",
+       [
+        "les",
+        "eux"
+       ],
+       "Complément indirect pluriel : leur."
+      ],
+      [
+       "Tu vas au bureau ? — Oui, j'",
+       "vais.",
+       "y",
+       [
+        "en",
+        "le"
+       ],
+       "« Y » remplace un lieu."
+      ]
+     ],
+     "questions": [
+      [
+       "« Tu manges le gâteau ? » → « Oui, je ___ mange » :",
+       [
+        "le",
+        "lui",
+        "y"
+       ],
+       0,
+       "Le gâteau : complément direct masculin → le."
+      ],
+      [
+       "« Tu téléphones à Paul ? » → « Oui, je ___ téléphone » :",
+       [
+        "lui",
+        "le",
+        "en"
+       ],
+       0,
+       "À Paul : complément indirect → lui."
+      ]
+     ]
+    },
+    {
+     "title": "Les connecteurs logiques",
+     "vocab": [
+      [
+       "d'abord",
+       "indique la première étape"
+      ],
+      [
+       "ensuite",
+       "indique l'étape qui suit"
+      ],
+      [
+       "enfin",
+       "indique la dernière étape"
+      ],
+      [
+       "cependant",
+       "introduit une opposition : mais"
+      ],
+      [
+       "parce que",
+       "introduit la cause"
+      ],
+      [
+       "donc",
+       "introduit la conséquence"
+      ]
+     ],
+     "sentences": [
+      [
+       "",
+       ", je me lève ; ensuite, je prends mon petit-déjeuner.",
+       "D'abord",
+       [
+        "Enfin",
+        "Donc"
+       ],
+       "« D'abord » ouvre la suite d'actions."
+      ],
+      [
+       "Il pleut,",
+       "je prends mon parapluie.",
+       "donc",
+       [
+        "cependant",
+        "d'abord"
+       ],
+       "Conséquence logique : donc."
+      ],
+      [
+       "Je viens,",
+       "je suis fatigué.",
+       "cependant",
+       [
+        "parce que",
+        "ensuite"
+       ],
+       "Opposition : cependant."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel connecteur exprime la cause ?",
+       [
+        "Parce que",
+        "Donc",
+        "Enfin"
+       ],
+       0,
+       "« Parce que » introduit la cause."
+      ],
+      [
+       "Quel connecteur exprime l'opposition ?",
+       [
+        "Cependant",
+        "Ensuite",
+        "Donc"
+       ],
+       0,
+       "« Cependant » marque une opposition."
+      ]
+     ]
+    },
+    {
+     "title": "Le monde du travail",
+     "vocab": [
+      [
+       "embaucher",
+       "recruter quelqu'un dans une entreprise"
+      ],
+      [
+       "salarié",
+       "personne qui travaille contre un salaire"
+      ],
+      [
+       "entretien d'embauche",
+       "rencontre pour obtenir un emploi"
+      ],
+      [
+       "curriculum vitæ",
+       "document qui présente son parcours professionnel"
+      ],
+      [
+       "licencier",
+       "renvoyer un employé de l'entreprise"
+      ],
+      [
+       "augmentation",
+       "hausse du salaire"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il a été",
+       ": il a perdu son emploi.",
+       "licencié",
+       [
+        "embauché",
+        "promu"
+       ],
+       "Être licencié = perdre son emploi."
+      ],
+      [
+       "Elle a passé un",
+       "pour obtenir ce poste.",
+       "entretien d'embauche",
+       [
+        "augmentation",
+        "bulletin"
+       ],
+       "L'entretien d'embauche précède l'embauche."
+      ],
+      [
+       "Après trois ans de bons résultats, il a obtenu une",
+       ".",
+       "augmentation",
+       [
+        "licenciement",
+        "absence"
+       ],
+       "Une augmentation est une hausse de salaire."
+      ]
+     ],
+     "questions": [
+      [
+       "Que signifie « embaucher » ?",
+       [
+        "Recruter",
+        "Renvoyer",
+        "Augmenter"
+       ],
+       0,
+       "Embaucher = recruter un salarié."
+      ],
+      [
+       "Quel document présente votre parcours ?",
+       [
+        "Le curriculum vitæ",
+        "Le contrat de bail",
+        "L'ordonnance"
+       ],
+       0,
+       "Le CV présente le parcours."
+      ]
+     ]
+    },
+    {
+     "title": "La santé",
+     "vocab": [
+      [
+       "malade",
+       "qui n'est pas en bonne santé"
+      ],
+      [
+       "guérir",
+       "retrouver la santé après une maladie"
+      ],
+      [
+       "ordonnance",
+       "papier du médecin avec les médicaments à prendre"
+      ],
+      [
+       "fièvre",
+       "température du corps trop élevée"
+      ],
+      [
+       "se soigner",
+       "prendre soin de sa santé"
+      ],
+      [
+       "rhume",
+       "maladie bénigne du nez et de la gorge"
+      ]
+     ],
+     "sentences": [
+      [
+       "Après une semaine, il a",
+       "de sa grippe.",
+       "guéri",
+       [
+        "tombé malade",
+        "souffert"
+       ],
+       "Guérir = retrouver la santé."
+      ],
+      [
+       "Le médecin m'a écrit une",
+       ".",
+       "ordonnance",
+       [
+        "addition",
+        "carte"
+       ],
+       "L'ordonnance liste les médicaments."
+      ],
+      [
+       "J'ai 39 °C de",
+       ".",
+       "fièvre",
+       [
+        "rhume",
+        "appétit"
+       ],
+       "La fièvre est une température élevée."
+      ]
+     ],
+     "questions": [
+      [
+       "Que donne le médecin pour les médicaments ?",
+       [
+        "Une ordonnance",
+        "Un livre",
+        "Un salaire"
+       ],
+       0,
+       "L'ordonnance prescrit les médicaments."
+      ],
+      [
+       "Que signifie « guérir » ?",
+       [
+        "Retrouver la santé",
+        "Tomber malade",
+        "Dormir"
+       ],
+       0,
+       "Guérir, c'est se rétablir."
+      ]
+     ]
+    },
+    {
+     "title": "Les médias",
+     "vocab": [
+      [
+       "actualités",
+       "informations récentes diffusées par les médias"
+      ],
+      [
+       "journaliste",
+       "personne qui cherche et écrit l'information"
+      ],
+      [
+       "une de couverture",
+       "première page d'un journal"
+      ],
+      [
+       "diffuser",
+       "transmettre une émission au public"
+      ],
+      [
+       "audience",
+       "nombre de personnes qui regardent ou écoutent"
+      ],
+      [
+       "source",
+       "origine d'une information"
+      ]
+     ],
+     "sentences": [
+      [
+       "Le journaliste a vérifié sa",
+       "avant de publier.",
+       "source",
+       [
+        "audience",
+        "publicité"
+       ],
+       "Une source fiable garantit l'information."
+      ],
+      [
+       "La chaîne",
+       "le match en direct.",
+       "diffuse",
+       [
+        "imprime",
+        "cache"
+       ],
+       "Diffuser = transmettre au public."
+      ],
+      [
+       "L'émission a une grande",
+       ": trois millions de téléspectateurs.",
+       "audience",
+       [
+        "source",
+        "page"
+       ],
+       "L'audience mesure le public."
+      ]
+     ],
+     "questions": [
+      [
+       "Qui écrit les articles ?",
+       [
+        "Le journaliste",
+        "Le lecteur",
+        "L'abonné"
+       ],
+       0,
+       "Le journaliste écrit l'information."
+      ],
+      [
+       "Que sont les « actualités » ?",
+       [
+        "Les informations récentes",
+        "Les publicités",
+        "Les romans"
+       ],
+       0,
+       "Les actualités informent sur le présent."
+      ]
+     ]
+    },
+    {
+     "title": "L'environnement",
+     "vocab": [
+      [
+       "pollution",
+       "dégradation de la nature par les déchets ou les gaz"
+      ],
+      [
+       "recycler",
+       "traiter les déchets pour les réutiliser"
+      ],
+      [
+       "déchets",
+       "matières jetées dont on ne se sert plus"
+      ],
+      [
+       "énergies renouvelables",
+       "énergies qui se reconstituent : soleil, vent"
+      ],
+      [
+       "réchauffement climatique",
+       "hausse de la température de la planète"
+      ],
+      [
+       "préserver",
+       "protéger pour l'avenir"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il faut",
+       "le plastique plutôt que le jeter.",
+       "recycler",
+       [
+        "brûler",
+        "oublier"
+       ],
+       "Recycler permet de réutiliser les matériaux."
+      ],
+      [
+       "Le solaire et l'éolien sont des énergies",
+       ".",
+       "renouvelables",
+       [
+        "fossiles",
+        "interdites"
+       ],
+       "Le soleil et le vent se renouvellent sans fin."
+      ],
+      [
+       "Nous devons",
+       "la biodiversité.",
+       "préserver",
+       [
+        "polluer",
+        "gaspiller"
+       ],
+       "Préserver = protéger."
+      ]
+     ],
+     "questions": [
+      [
+       "Qu'est-ce que le réchauffement climatique ?",
+       [
+        "La hausse des températures mondiales",
+        "Une saison froide",
+        "Un courant marin"
+       ],
+       0,
+       "C'est l'augmentation globale des températures."
+      ],
+      [
+       "Que signifie « recycler » ?",
+       [
+        "Réutiliser les déchets",
+        "Jeter à la poubelle",
+        "Acheter neuf"
+       ],
+       0,
+       "Recycler transforme les déchets en ressources."
+      ]
+     ]
+    },
+    {
+     "title": "Les voyages",
+     "vocab": [
+      [
+       "aller-retour",
+       "billet avec le trajet et le retour"
+      ],
+      [
+       "valise",
+       "grande sacoche rigide pour les voyages"
+      ],
+      [
+       "séjour",
+       "temps passé dans un lieu pendant un voyage"
+      ],
+      [
+       "réserver",
+       "retenir à l'avance une place ou une chambre"
+      ],
+      [
+       "frontière",
+       "ligne qui sépare deux pays"
+      ],
+      [
+       "retard",
+       "état d'un transport qui part plus tard que prévu"
+      ]
+     ],
+     "sentences": [
+      [
+       "J'ai",
+       "une chambre d'hôtel pour trois nuits.",
+       "réservé",
+       [
+        "annulé",
+        "perdu"
+       ],
+       "Réserver = retenir à l'avance."
+      ],
+      [
+       "Notre train a une heure de",
+       ".",
+       "retard",
+       [
+        "avance",
+        "voie"
+       ],
+       "En retard = plus tard que prévu."
+      ],
+      [
+       "Je préfère un billet",
+       ": je reviens le dimanche.",
+       "aller-retour",
+       [
+        "sans garantie",
+        "perdu"
+       ],
+       "L'aller-retour comprend le retour."
+      ]
+     ],
+     "questions": [
+      [
+       "Que signifie « réserver » ?",
+       [
+        "Retenir à l'avance",
+        "Annuler",
+        "Payer en retard"
+       ],
+       0,
+       "On réserve avant d'arriver."
+      ],
+      [
+       "Qu'est-ce qu'une frontière ?",
+       [
+        "La limite entre deux pays",
+        "Une gare",
+        "Une valise"
+       ],
+       0,
+       "La frontière sépare deux États."
+      ]
+     ]
+    },
+    {
+     "title": "Donner son opinion",
+     "vocab": [
+      [
+       "à mon avis",
+       "formule pour introduire son opinion"
+      ],
+      [
+       "selon moi",
+       "de mon point de vue"
+      ],
+      [
+       "je pense que",
+       "formule d'opinion courante"
+      ],
+      [
+       "en revanche",
+       "introduit un point de vue opposé"
+      ],
+      [
+       "convaincre",
+       "faire accepter son idée à quelqu'un"
+      ],
+      [
+       "nuancer",
+       "apporter une précision qui limite une affirmation"
+      ]
+     ],
+     "sentences": [
+      [
+       "",
+       ", cette ville est la plus agréable de France.",
+       "À mon avis",
+       [
+        "En revanche",
+        "Puisque"
+       ],
+       "« À mon avis » introduit l'opinion."
+      ],
+      [
+       "Ce film est long ;",
+       ", les acteurs sont excellents.",
+       "en revanche",
+       [
+        "à mon avis",
+        "donc"
+       ],
+       "« En revanche » oppose deux idées."
+      ],
+      [
+       "Il faut",
+       "son argument avec des exemples.",
+       "nuancer",
+       [
+        "exagérer",
+        "cacher"
+       ],
+       "Nuancer = apporter des précisions."
+      ]
+     ],
+     "questions": [
+      [
+       "Quelle formule introduit une opinion ?",
+       [
+        "Selon moi",
+        "En revanche",
+        "C'est pourquoi"
+       ],
+       0,
+       "« Selon moi » donne son point de vue."
+      ],
+      [
+       "Que signifie « convaincre » ?",
+       [
+        "Faire accepter son idée",
+        "Se tromper",
+        "Refuser"
+       ],
+       0,
+       "Convaincre = persuader."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "name": "Niveau 4 · B2",
+   "description": "Avancé : subjonctif, argumentation, expressions idiomatiques.",
+   "steps": [
+    {
+     "title": "Le subjonctif présent",
+     "vocab": [
+      [
+       "subjonctif",
+       "mode des sentiments, du doute et de la nécessité"
+      ],
+      [
+       "il faut que",
+       "expression qui appelle le subjonctif"
+      ],
+      [
+       "bien que",
+       "concession suivie du subjonctif"
+      ],
+      [
+       "avant que",
+       "antériorité suivie du subjonctif"
+      ],
+      [
+       "douter que",
+       "exprimer l'incertitude, suivi du subjonctif"
+      ],
+      [
+       "regretter que",
+       "exprimer un regret, suivi du subjonctif"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il faut que tu",
+       "à l'heure demain.",
+       "sois",
+       [
+        "es",
+        "seras"
+       ],
+       "« Il faut que » + subjonctif : que tu sois."
+      ],
+      [
+       "Bien qu'il",
+       "fatigué, il continue.",
+       "soit",
+       [
+        "est",
+        "était"
+       ],
+       "« Bien que » + subjonctif : qu'il soit."
+      ],
+      [
+       "Je doute qu'elle",
+       "la vérité.",
+       "dise",
+       [
+        "dit",
+        "dira"
+       ],
+       "« Douter que » + subjonctif : qu'elle dise."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel mode suit « il faut que » ?",
+       [
+        "Le subjonctif",
+        "L'indicatif",
+        "L'impératif"
+       ],
+       0,
+       "« Il faut que » appelle le subjonctif."
+      ],
+      [
+       "« Je suis content que tu ___ là » (être) :",
+       [
+        "sois",
+        "es",
+        "seras"
+       ],
+       0,
+       "Le sentiment + que → subjonctif : que tu sois."
+      ]
+     ]
+    },
+    {
+     "title": "Exprimer la condition",
+     "vocab": [
+      [
+       "conditionnel présent",
+       "mode du possible : je ferais"
+      ],
+      [
+       "si + imparfait",
+       "structure de l'hypothèse irréelle au présent"
+      ],
+      [
+       "hypothèse",
+       "supposition que l'on imagine"
+      ],
+      [
+       "à condition que",
+       "condition + subjonctif"
+      ],
+      [
+       "au cas où",
+       "exprimer une éventualité"
+      ],
+      [
+       "fournir que",
+       "à la condition que, suivi du subjonctif"
+      ]
+     ],
+     "sentences": [
+      [
+       "Si j'avais le temps, je",
+       "plus souvent.",
+       "voyagerais",
+       [
+        "voyage",
+        "voyagerai"
+       ],
+       "Si + imparfait → conditionnel : je voyagerais."
+      ],
+      [
+       "Tu viendras,",
+       "que tu préviennes.",
+       "à condition",
+       [
+        "au cas",
+        "malgré"
+       ],
+       "« À condition que » + subjonctif."
+      ],
+      [
+       "",
+       "où tu serais en retard, appelle-moi.",
+       "Au cas",
+       [
+        "Dans le",
+        "Pour le"
+       ],
+       "« Au cas où » + conditionnel."
+      ]
+     ],
+     "questions": [
+      [
+       "« Si j'étais riche, j'achèterais une maison » est une hypothèse...",
+       [
+        "irréelle du présent",
+        "réelle du futur",
+        "passée"
+       ],
+       0,
+       "Si + imparfait exprime l'irréel du présent."
+      ],
+      [
+       "Après « si » exprimant une condition, on n'emploie jamais...",
+       [
+        "le conditionnel",
+        "l'imparfait",
+        "le présent"
+       ],
+       0,
+       "Pas de conditionnel directement après « si »."
+      ]
+     ]
+    },
+    {
+     "title": "Le discours rapporté",
+     "vocab": [
+      [
+       "discours indirect",
+       "rapporter les paroles de quelqu'un"
+      ],
+      [
+       "discours direct",
+       "citer les paroles telles quelles, avec guillemets"
+      ],
+      [
+       "décalage temporel",
+       "changement des temps quand on rapporte au passé"
+      ],
+      [
+       "verbe introducteur",
+       "verbe qui introduit le discours : dire, demander"
+      ],
+      [
+       "il a dit que",
+       "formule pour rapporter une affirmation"
+      ],
+      [
+       "il m'a demandé si",
+       "formule pour rapporter une question"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il a dit qu'il",
+       "fatigué.",
+       "était",
+       [
+        "est",
+        "sera"
+       ],
+       "Discours rapporté au passé : présent → imparfait."
+      ],
+      [
+       "Elle m'a demandé si je",
+       "du temps.",
+       "avais",
+       [
+        "ai",
+        "aurai"
+       ],
+       "Présent → imparfait dans le discours indirect."
+      ],
+      [
+       "« Je viendrai demain », il a dit qu'il",
+       "le lendemain.",
+       "viendrait",
+       [
+        "viendra",
+        "vient"
+       ],
+       "Futur → conditionnel dans le rapporté au passé."
+      ]
+     ],
+     "questions": [
+      [
+       "Au discours indirect au passé, « aujourd'hui » devient...",
+       [
+        "ce jour-là",
+        "demain",
+        "hier"
+       ],
+       0,
+       "Le temps se décale : aujourd'hui → ce jour-là."
+      ],
+      [
+       "Rapportez : « Où vas-tu ? » → Il m'a demandé...",
+       [
+        "où j'allais",
+        "où je vais",
+        "où j'irai"
+       ],
+       0,
+       "Question au présent → imparfait dans le rapporté."
+      ]
+     ]
+    },
+    {
+     "title": "La voix passive",
+     "vocab": [
+      [
+       "voix passive",
+       "construction : être + participe passé"
+      ],
+      [
+       "complément d'agent",
+       "celui qui fait l'action, introduit par « par »"
+      ],
+      [
+       "transformer en passive",
+       "mettre l'objet en sujet : Le chat mange la souris → La souris est mangée"
+      ],
+      [
+       "voix active",
+       "construction où le sujet fait l'action"
+      ],
+      [
+       "participe passé accordé",
+       "dans la passive, il s'accorde avec le sujet"
+      ],
+      [
+       "impersonnelle",
+       "construction sans sujet défini : il est interdit de"
+      ]
+     ],
+     "sentences": [
+      [
+       "Ce roman a été",
+       "par Camus.",
+       "écrit",
+       [
+        "écrire",
+        "écrivait"
+       ],
+       "Passive : être + participe passé."
+      ],
+      [
+       "La loi a été votée",
+       "le Parlement.",
+       "par",
+       [
+        "de",
+        "avec"
+       ],
+       "Le complément d'agent s'introduit par « par »."
+      ],
+      [
+       "Les colis sont",
+       "s chaque matin.",
+       "livré",
+       [
+        "livrer",
+        "livraisons"
+       ],
+       "Le participe s'accorde : livrés."
+      ]
+     ],
+     "questions": [
+      [
+       "Mettez en voix passive : « Molière a écrit cette pièce » :",
+       [
+        "Cette pièce a été écrite par Molière",
+        "Cette pièce écrivit Molière",
+        "Molière est écrit"
+       ],
+       0,
+       "L'objet devient sujet : être + participe + par + agent."
+      ],
+      [
+       "Dans la voix passive, l'auxiliaire est...",
+       [
+        "être",
+        "avoir",
+        "devenir"
+       ],
+       0,
+       "La passive se construit avec « être » + participe passé."
+      ]
+     ]
+    },
+    {
+     "title": "Les pronoms relatifs",
+     "vocab": [
+      [
+       "qui",
+       "pronom relatif sujet : l'homme qui parle"
+      ],
+      [
+       "que",
+       "pronom relatif complément direct : le livre que je lis"
+      ],
+      [
+       "dont",
+       "remplace « de + antécédent » : la ville dont je parle"
+      ],
+      [
+       "où",
+       "relatif de lieu ou de temps : la maison où je suis né"
+      ],
+      [
+       "lequel",
+       "relatif variable : la raison pour laquelle"
+      ],
+      [
+       "antécédent",
+       "nom auquel se rapporte le pronom relatif"
+      ]
+     ],
+     "sentences": [
+      [
+       "L'homme",
+       "porte un chapeau est mon voisin.",
+       "qui",
+       [
+        "que",
+        "dont"
+       ],
+       "« Qui » est sujet du verbe qui suit."
+      ],
+      [
+       "Le livre",
+       "tu m'as offert est passionnant.",
+       "que",
+       [
+        "qui",
+        "dont"
+       ],
+       "« Que » est complément direct."
+      ],
+      [
+       "C'est un sujet",
+       "tout le monde parle.",
+       "dont",
+       [
+        "que",
+        "qui"
+       ],
+       "« Parler de » → dont."
+      ]
+     ],
+     "questions": [
+      [
+       "« La ville ___ je viens » : quel relatif ?",
+       [
+        "d'où",
+        "où",
+        "que"
+       ],
+       0,
+       "Venir de + lieu → d'où."
+      ],
+      [
+       "« Le motif ___ il a refusé reste flou » :",
+       [
+        "pour lequel",
+        "pour qui",
+        "dont lequel"
+       ],
+       0,
+       "Le motif pour lequel : relatif variable."
+      ]
+     ]
+    },
+    {
+     "title": "L'argumentation",
+     "vocab": [
+      [
+       "thèse",
+       "point de vue que l'on défend"
+      ],
+      [
+       "argument",
+       "raison qui soutient une thèse"
+      ],
+      [
+       "exemple",
+       "cas concret qui illustre un argument"
+      ],
+      [
+       "concession",
+       "reconnaissance d'un point de vue adverse"
+      ],
+      [
+       "réfuter",
+       "montrer qu'un argument est faux"
+      ],
+      [
+       "conclusion",
+       "dernière partie qui résume et clôt"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il a",
+       "mon argument avec des faits précis.",
+       "réfuté",
+       [
+        "soutenu",
+        "illustré"
+       ],
+       "Réfuter = démolir un argument."
+      ],
+      [
+       "Bien que cet avis",
+       "du bon sens, il est incomplet.",
+       "relève",
+       [
+        "relevé",
+        "reliait"
+       ],
+       "La concession admet une part de vérité."
+      ],
+      [
+       "En",
+       ", je dirai que le débat reste ouvert.",
+       "conclusion",
+       [
+        "introduction",
+        "thèse"
+       ],
+       "La conclusion clôt le texte."
+      ]
+     ],
+     "questions": [
+      [
+       "Qu'est-ce qu'une thèse ?",
+       [
+        "Le point de vue défendu",
+        "Un exemple",
+        "Une conclusion"
+       ],
+       0,
+       "La thèse est l'idée défendue."
+      ],
+      [
+       "Que signifie « réfuter » ?",
+       [
+        "Prouver qu'un argument est faux",
+        "Accepter",
+        "Répéter"
+       ],
+       0,
+       "Réfuter, c'est contredire avec des preuves."
+      ]
+     ]
+    },
+    {
+     "title": "Les expressions idiomatiques",
+     "vocab": [
+      [
+       "poser un lapin",
+       "ne pas venir à un rendez-vous sans prévenir"
+      ],
+      [
+       "avoir le cafard",
+       "être déprimé, avoir le moral bas"
+      ],
+      [
+       "coûter les yeux de la tête",
+       "être extrêmement cher"
+      ],
+      [
+       "tomber dans les pommes",
+       "s'évanouir"
+      ],
+      [
+       "donner sa langue au chat",
+       "abandonner la recherche d'une réponse"
+      ],
+      [
+       "en faire tout un fromage",
+       "exagérer l'importance d'un problème"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il m'a",
+       ": il n'est jamais venu au rendez-vous.",
+       "posé un lapin",
+       [
+        "donné un chat",
+        "fait un fromage"
+       ],
+       "Poser un lapin = manquer un rendez-vous."
+      ],
+      [
+       "Cette voiture m'a coûté",
+       ".",
+       "les yeux de la tête",
+       [
+        "la tête sur les épaules",
+        "une bouchée de pain"
+       ],
+       "Expression de la cherté extrême."
+      ],
+      [
+       "Elle a",
+       "en apprenant la nouvelle.",
+       "tombé dans les pommes",
+       [
+        "pris la poudre d'escampette",
+        "mis la main à la pâte"
+       ],
+       "Tomber dans les pommes = s'évanouir."
+      ]
+     ],
+     "questions": [
+      [
+       "« Avoir le cafard » signifie :",
+       [
+        "Être triste",
+        "Avoir peur",
+        "Avoir faim"
+       ],
+       0,
+       "Le cafard symbolise la déprime."
+      ],
+      [
+       "« En faire tout un fromage » signifie :",
+       [
+        "Exagérer",
+        "Cuisiner",
+        "Se réconcilier"
+       ],
+       0,
+       "C'est dramatiser sans raison."
+      ]
+     ]
+    },
+    {
+     "title": "Le vocabulaire abstrait",
+     "vocab": [
+      [
+       "conscience",
+       "perception de soi et de ses actes"
+      ],
+      [
+       "esprit",
+       "faculté de penser ; côté intellectuel"
+      ],
+      [
+       "libre arbitre",
+       "capacité de choisir librement"
+      ],
+      [
+       "destin",
+       "force supposée qui déterminerait la vie"
+      ],
+      [
+       "moralité",
+       "caractère de ce qui est bien ou mal"
+      ],
+      [
+       "raison",
+       "faculté de penser logiquement"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il a agi de son propre",
+       ", sans influence extérieure.",
+       "gré",
+       [
+        "chef",
+        "côté"
+       ],
+       "« De son propre gré » = volontairement."
+      ],
+      [
+       "La",
+       "humaine distingue le bien du mal.",
+       "conscience",
+       [
+        "science",
+        "essence"
+       ],
+       "La conscience morale juge les actes."
+      ],
+      [
+       "Le",
+       "oppose l'instinct : c'est la faculté de penser.",
+       "raison",
+       [
+        "saison",
+        "toison"
+       ],
+       "La raison est la pensée logique."
+      ]
+     ],
+     "questions": [
+      [
+       "Que signifie « libre arbitre » ?",
+       [
+        "La capacité de choisir librement",
+        "Un hasard",
+        "Une obligation"
+       ],
+       0,
+       "Le libre arbitre est la liberté de décision."
+      ],
+      [
+       "Le « destin » désigne...",
+       [
+        "une force qui dirigerait la vie",
+        "un choix raisonné",
+        "une obligation légale"
+       ],
+       0,
+       "Le destin est une idée de vie préécrite."
+      ]
+     ]
+    },
+    {
+     "title": "Le lexique de l'économie",
+     "vocab": [
+      [
+       "inflation",
+       "hausse générale et durable des prix"
+      ],
+      [
+       "chômage",
+       "situation de celui qui cherche un emploi sans en trouver"
+      ],
+      [
+       "croissance",
+       "augmentation de la production d'un pays"
+      ],
+      [
+       "consommateur",
+       "personne qui achète et utilise des produits"
+      ],
+      [
+       "marché",
+       "lieu ou système d'échanges entre offre et demande"
+      ],
+      [
+       "impôt",
+       "somme prélevée par l'État pour financer ses missions"
+      ]
+     ],
+     "sentences": [
+      [
+       "L'",
+       "a fait grimper les prix de 5 % cette année.",
+       "inflation",
+       [
+        "croissance",
+        "récession"
+       ],
+       "L'inflation est une hausse des prix."
+      ],
+      [
+       "La",
+       "française a progressé de 1 %.",
+       "croissance",
+       [
+        "perte",
+        "chute"
+       ],
+       "La croissance augmente la richesse."
+      ],
+      [
+       "Chaque salarié paie ses",
+       "chaque année.",
+       "impôts",
+       [
+        "salaires",
+        "primes"
+       ],
+       "L'impôt finance l'État."
+      ]
+     ],
+     "questions": [
+      [
+       "Qu'est-ce que le chômage ?",
+       [
+        "Le fait d'être sans emploi en en cherchant un",
+        "Une hausse des prix",
+        "Un impôt"
+       ],
+       0,
+       "Le chômage concerne les demandeurs d'emploi."
+      ],
+      [
+       "L'inflation correspond à...",
+       [
+        "une hausse générale des prix",
+        "une baisse des prix",
+        "une hausse des salaires"
+       ],
+       0,
+       "L'inflation érode le pouvoir d'achat."
+      ]
+     ]
+    },
+    {
+     "title": "Politique et société",
+     "vocab": [
+      [
+       "citoyenneté",
+       "qualité de membre d'un État avec droits et devoirs"
+      ],
+      [
+       "électorat",
+       "ensemble des électeurs"
+      ],
+      [
+       "loi",
+       "règle votée qui s'impose à tous"
+      ],
+      [
+       "débat public",
+       "discussion collective sur les affaires de la cité"
+      ],
+      [
+       "engagement",
+       "action de s'impliquer pour une cause"
+      ],
+      [
+       "discrimination",
+       "traitement inégal fondé sur un critère interdit"
+      ]
+     ],
+     "sentences": [
+      [
+       "La",
+       "garantit l'égalité devant la justice.",
+       "loi",
+       [
+        "coutume",
+        "rumeur"
+       ],
+       "La loi est la même pour tous."
+      ],
+      [
+       "Lutter contre la",
+       "est un devoir démocratique.",
+       "discrimination",
+       [
+        "participation",
+        "élection"
+       ],
+       "La discrimination est un traitement inégalitaire."
+      ],
+      [
+       "Le vote exprime la volonté de l'",
+       ".",
+       "électorat",
+       [
+        "patronat",
+        "auditoire"
+       ],
+       "L'électorat choisit ses représentants."
+      ]
+     ],
+     "questions": [
+      [
+       "Qu'est-ce que la citoyenneté ?",
+       [
+        "L'appartenance à un État avec droits et devoirs",
+        "Un passeport volé",
+        "Un métier"
+       ],
+       0,
+       "Le citoyen participe à la vie de l'État."
+      ],
+      [
+       "La discrimination est...",
+       [
+        "un traitement inégal injuste",
+        "une règle de droit",
+        "un vote"
+       ],
+       0,
+       "Elle s'appuie sur des critères comme l'origine ou le sexe."
+      ]
+     ]
+    },
+    {
+     "title": "Nuances et registres",
+     "vocab": [
+      [
+       "registre soutenu",
+       "langue soignée, formelle"
+      ],
+      [
+       "registre familier",
+       "langue de la vie quotidienne, décontractée"
+      ],
+      [
+       "synonyme",
+       "mot de sens proche"
+      ],
+      [
+       "connotation",
+       "sens second, affectif d'un mot"
+      ],
+      [
+       "dénotation",
+       "sens premier, objectif d'un mot"
+      ],
+      [
+       "périphrase",
+       "groupe de mots qui remplace un mot"
+      ]
+     ],
+     "sentences": [
+      [
+       "« Une bagnole » est familier ; « une automobile » est...",
+       "",
+       "soutenu",
+       [
+        "familier",
+        "argotique"
+       ],
+       "Registres : bagnole (familier) / automobile (soutenu)."
+      ],
+      [
+       "« La ville lumière » est une",
+       "de Paris.",
+       "périphrase",
+       [
+        "connotation",
+        "répétition"
+       ],
+       "Périphrase : désigner Paris autrement."
+      ],
+      [
+       "Le mot « travail » dénote ; « ouvrage »",
+       "une valeur culturelle.",
+       "connote",
+       [
+        "dénote",
+        "négative"
+       ],
+       "La connotation ajoute un sens second."
+      ]
+     ],
+     "questions": [
+      [
+       "Quel registre convient à une lettre officielle ?",
+       [
+        "Le registre soutenu",
+        "Le registre familier",
+        "L'argot"
+       ],
+       0,
+       "Les documents officiels exigent le soutenu."
+      ],
+      [
+       "La « dénotation » est...",
+       [
+        "le sens objectif d'un mot",
+        "le sens émotionnel",
+        "un synonyme"
+       ],
+       0,
+       "Dénoter = signifier au sens premier."
+      ]
+     ]
+    },
+    {
+     "title": "Les homophones difficiles",
+     "vocab": [
+      [
+       "a/à",
+       "verbe avoir ou préposition de lieu"
+      ],
+      [
+       "ce/se",
+       "déterminant ou pronom réfléchi"
+      ],
+      [
+       "ou/où",
+       "conjonction de choix ou adverbe de lieu"
+      ],
+      [
+       "son/sont",
+       "déterminant possessif ou verbe être"
+      ],
+      [
+       "peu/peut",
+       "quantité faible ou verbe pouvoir"
+      ],
+      [
+       "laquelle",
+       "pronom relatif féminin variable"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il",
+       "parti à six heures.",
+       "est",
+       [
+        "et",
+        "es"
+       ],
+       "Verbe être : il est parti."
+      ],
+      [
+       "Je ne sais",
+       "partir ce soir ou demain.",
+       "si",
+       [
+        "scie",
+        "s'y"
+       ],
+       "« Si » introduit l'alternative rapportée."
+      ],
+      [
+       "La ville",
+       "je réside est calme.",
+       "où",
+       [
+        "ou",
+        "houx"
+       ],
+       "« Où » avec accent : adverbe de lieu."
+      ]
+     ],
+     "questions": [
+      [
+       "« ___ maison est grande » :",
+       [
+        "Sa",
+        "Ça",
+        "Ça s'a"
+       ],
+       0,
+       "Déterminant possessif : sa maison."
+      ],
+      [
+       "« Ils ___ contents » — quel homophone ?",
+       [
+        "sont",
+        "son",
+        "sons"
+       ],
+       0,
+       "Verbe être : ils sont contents."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "name": "Niveau 5 · C1",
+   "description": "Autonome : nuances, registres, vocabulaire abstrait et professionnel.",
+   "steps": [
+    {
+     "title": "Subjonctif passé et doute",
+     "vocab": [
+      [
+       "subjonctif passé",
+       "antériorité au subjonctif : que j'aie fait"
+      ],
+      [
+       "exprimer le doute",
+       "je ne pense pas que + subjonctif"
+      ],
+      [
+       "quoique",
+       "concession : quoi qu'il arrive"
+      ],
+      [
+       "éventualité",
+       "ce qui peut se produire"
+      ],
+      [
+       "probabilité",
+       "ce qui est vraisemblable"
+      ],
+      [
+       "certitude",
+       "fait dont on est sûr, suivi de l'indicatif"
+      ]
+     ],
+     "sentences": [
+      [
+       "Je ne pense pas qu'il",
+       "déjà arrivé.",
+       "ait",
+       [
+        "a",
+        "aura"
+       ],
+       "Négation du penser + que → subjonctif : qu'il ait."
+      ],
+      [
+       "Elle regrette que nous",
+       "partis sans elle.",
+       "soyons",
+       [
+        "sommes",
+        "serons"
+       ],
+       "Regretter que + subjonctif passé."
+      ],
+      [
+       "Quoi qu'il",
+       ", je maintiens ma décision.",
+       "arrive",
+       [
+        "arrivera",
+        "arriverait"
+       ],
+       "« Quoique » + subjonctif."
+      ]
+     ],
+     "questions": [
+      [
+       "« Je suis sûr qu'il ___ là » (être, indicatif) :",
+       [
+        "est",
+        "soit",
+        "serait"
+       ],
+       0,
+       "La certitude appelle l'indicatif."
+      ],
+      [
+       "Quel mode après « bien que » au passé ?",
+       [
+        "Le subjonctif passé",
+        "Le futur antérieur",
+        "Le passé composé"
+       ],
+       0,
+       "Bien que + subjonctif, y compris passé."
+      ]
+     ]
+    },
+    {
+     "title": "Articulations complexes",
+     "vocab": [
+      [
+       "en dépit de",
+       "malgré, + nom : en dépit des efforts"
+      ],
+      [
+       "loin de",
+       "loin d'être, nuance négative"
+      ],
+      [
+       "à force de",
+       "grâce à la répétition d'un effort"
+      ],
+      [
+       "autant que",
+       "comparaison d'égalité"
+      ],
+      [
+       "d'autant plus que",
+       "intensifie la raison"
+      ],
+      [
+       "ne serait-ce que",
+       "même seulement, mise en avant minimale"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il a réussi",
+       "s'être entraîné chaque jour.",
+       "à force",
+       [
+        "à défaut",
+        "au lieu"
+       ],
+       "« À force de » = par la répétition."
+      ],
+      [
+       "Il faut de l'ordre,",
+       "que pour le respect qu'on nous doit.",
+       "ne serait-ce",
+       [
+        "ne pas être",
+        "non seulement"
+       ],
+       "« Ne serait-ce que » isole un exemple minimal."
+      ],
+      [
+       ", il a raison, il manque de tact.",
+       "",
+       "Sans doute",
+       [
+        "Sans faute",
+        "Sans recours"
+       ],
+       "« Sans doute » nuance une affirmation."
+      ]
+     ],
+     "questions": [
+      [
+       "« En dépit de » est suivi de...",
+       [
+        "un nom ou pronom",
+        "un subjonctif",
+        "un infinitif"
+       ],
+       0,
+       "En dépit de + nom ; malgré = synonyme."
+      ],
+      [
+       "« D'autant plus que » sert à...",
+       [
+        "intensifier une cause",
+        "opposer",
+        "conclure"
+       ],
+       0,
+       "Il renforce la justification."
+      ]
+     ]
+    },
+    {
+     "title": "Rhétorique et débat",
+     "vocab": [
+      [
+       "plaidoyer",
+       "discours qui défend une cause"
+      ],
+      [
+       "réquisitoire",
+       "discours qui accuse une cause ou une personne"
+      ],
+      [
+       "ironie",
+       "dire le contraire de ce que l'on pense pour critiquer"
+      ],
+      [
+       "amalgame",
+       "confusion injustifiée entre deux choses"
+      ],
+      [
+       "détourner",
+       "utiliser un argument hors de son sens"
+      ],
+      [
+       "modérer",
+       "tempérer ses propos, limiter l'excès"
+      ]
+     ],
+     "sentences": [
+      [
+       "Son discours était un véritable",
+       "contre la corruption.",
+       "réquisitoire",
+       [
+        "plaidoyer",
+        "eulogie"
+       ],
+       "Le réquisitoire accuse."
+      ],
+      [
+       "Établir un",
+       "entre les deux affaires serait une erreur.",
+       "amalgame",
+       [
+        "analogue",
+        "anagramme"
+       ],
+       "L'amalgame confond à tort."
+      ],
+      [
+       "Il a",
+       "ses propos après la polémique.",
+       "modérés",
+       [
+        "durcis",
+        "répétés"
+       ],
+       "Modérer = atténuer."
+      ]
+     ],
+     "questions": [
+      [
+       "Un « plaidoyer » sert à...",
+       [
+        "défendre",
+        "accuser",
+        "rires"
+       ],
+       0,
+       "Le plaidoyer défend une cause."
+      ],
+      [
+       "L'ironie consiste à...",
+       [
+        "dire le contraire pour critiquer",
+        "parler sans ambiguïté",
+        "citer un exemple"
+       ],
+       0,
+       "L'ironie joue sur le contraste."
+      ]
+     ]
+    },
+    {
+     "title": "Registres de langue",
+     "vocab": [
+      [
+       "vulgaire",
+       "registre grossier à éviter"
+      ],
+      [
+       "courant",
+       "registre de la communication ordinaire"
+      ],
+      [
+       "familier",
+       "registre de l'intimité, de l'oral détendu"
+      ],
+      [
+       "soutenu",
+       "registre élevé, soigné"
+      ],
+      [
+       "argot",
+       "langue de groupes fermés, à code"
+      ],
+      [
+       "euphémisme",
+       "atténuation d'une réalité brutale"
+      ]
+     ],
+     "sentences": [
+      [
+       "« Il a claqué la porte » est plus",
+       "que « il a quitté brusquement ».",
+       "familier",
+       [
+        "soutenu",
+        "technique"
+       ],
+       "Claquer la porte relève du familier."
+      ],
+      [
+       "« Il nous a quittés » pour « il est mort » est un",
+       ".",
+       "euphémisme",
+       [
+        "pléonasme",
+        "hyperbole"
+       ],
+       "L'euphémisme adoucit la réalité."
+      ],
+      [
+       "« Veuillez agréer... » relève du registre",
+       ".",
+       "soutenu",
+       [
+        "familier",
+        "vulgaire"
+       ],
+       "Formule épistolaire du soutenu."
+      ]
+     ],
+     "questions": [
+      [
+       "Un « euphémisme » sert à...",
+       [
+        "atténuer une réalité",
+        "exagérer",
+        "répéter"
+       ],
+       0,
+       "Il atténue : « il nous a quittés » pour mourir."
+      ],
+      [
+       "L'argot est...",
+       [
+        "un code de groupe fermé",
+        "la langue officielle",
+        "le registre écrit"
+       ],
+       0,
+       "L'argot est cryptique pour les non-initiés."
+      ]
+     ]
+    },
+    {
+     "title": "Locutions figées",
+     "vocab": [
+      [
+       "à tort et à travers",
+       "sans méthode, n'importe comment"
+      ],
+      [
+       "du bout des lèvres",
+       "avec réticence, à peine"
+      ],
+      [
+       "à bon escient",
+       "à bon moment, utilement"
+      ],
+      [
+       "de haute lutte",
+       "digne d'un combat difficile"
+      ],
+      [
+       "à dessein",
+       "volontairement, exprès"
+      ],
+      [
+       "sans coup férir",
+       "sans difficulté, sans combat"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il répond",
+       ", sans réfléchir.",
+       "à tort et à travers",
+       [
+        "du bout des lèvres",
+        "de haute lutte"
+       ],
+       "À tort et à travers = n'importe comment."
+      ],
+      [
+       "Elle a accepté",
+       ", visiblement contre son gré.",
+       "du bout des lèvres",
+       [
+        "à dessein",
+        "sans coup férir"
+       ],
+       "Du bout des lèvres = de mauvaise grâce."
+      ],
+      [
+       "Il a vaincu",
+       ": aucun obstacle ne s'est dressé.",
+       "sans coup férir",
+       [
+        "à dessein",
+        "à bon escient"
+       ],
+       "Sans coup férir = sans effort ni résistance."
+      ]
+     ],
+     "questions": [
+      [
+       "« À dessein » signifie...",
+       [
+        "volontairement",
+        "par hasard",
+        "difficilement"
+       ],
+       0,
+       "À dessein = exprès."
+      ],
+      [
+       "« À bon escient » signifie...",
+       [
+        "utilement, au bon moment",
+        "en vain",
+        "par erreur"
+       ],
+       0,
+       "Employer ses efforts à bon escient."
+      ]
+     ]
+    },
+    {
+     "title": "Psychologie",
+     "vocab": [
+      [
+       "empathie",
+       "capacité de ressentir ce que l'autre éprouve"
+      ],
+      [
+       "résilience",
+       "capacité à se reconstruire après un choc"
+      ],
+      [
+       "angoisse",
+       "peur profonde sans objet précis"
+      ],
+      [
+       "esten",
+       "estime de soi ; considération de sa propre valeur"
+      ],
+      [
+       "inhibition",
+       "blocage qui empêche d'agir ou de s'exprimer"
+      ],
+      [
+       "épanouissement",
+       "état de développement harmonieux de soi"
+      ]
+     ],
+     "sentences": [
+      [
+       "Sa",
+       "lui a permis de rebondir après l'échec.",
+       "résilience",
+       [
+        "angoisse",
+        "inhibition"
+       ],
+       "La résilience est une force de reconstruction."
+      ],
+      [
+       "Faire preuve d'",
+       ", c'est comprendre les émotions d'autrui.",
+       "empathie",
+       [
+        "apathie",
+        "antipathie"
+       ],
+       "L'empathie est un partage émotionnel."
+      ],
+      [
+       "Son",
+       "l'empêche de parler en public.",
+       "inhibition",
+       [
+        "élan",
+        "estime"
+       ],
+       "L'inhibition bloque l'action."
+      ]
+     ],
+     "questions": [
+      [
+       "Que signifie « résilience » ?",
+       [
+        "Se reconstruire après une épreuve",
+        "Rester figé",
+        "S'isoler"
+       ],
+       0,
+       "La résilience est une renaissance après le choc."
+      ],
+      [
+       "L'empathie, c'est...",
+       [
+        "ressentir ce que l'autre ressent",
+        "ressentir de l'hostilité",
+        "ressentir de l'indifférence"
+       ],
+       0,
+       "Elle crée un lien émotionnel."
+      ]
+     ]
+    },
+    {
+     "title": "Droit et institutions",
+     "vocab": [
+      [
+       "juridiction",
+       "tribunal ou autorité qui juge"
+      ],
+      [
+       "recours",
+       "moyen de contester une décision"
+      ],
+      [
+       "statuer",
+       "rendre une décision de justice"
+      ],
+      [
+       "litige",
+       "désaccord susceptible d'être jugé"
+      ],
+      [
+       "acquitter",
+       "déclarer quelqu'un non coupable"
+      ],
+      [
+       "faute grave",
+       "manquement si sérieux qu'il justifie une sanction immédiate"
+      ]
+     ],
+     "sentences": [
+      [
+       "Le tribunal doit",
+       "avant la fin du mois.",
+       "statuer",
+       [
+        "statuer la loi",
+        "reconnaître"
+       ],
+       "Statuer = trancher juridiquement."
+      ],
+      [
+       "Il a fait",
+       "de la décision en appel.",
+       "recours",
+       [
+        "procès",
+        "amende"
+       ],
+       "Le recours permet de contester."
+      ],
+      [
+       "L'accusé a été",
+       "faute de preuves.",
+       "acquitté",
+       [
+        "condamné",
+        "écroué"
+       ],
+       "Acquitter = juger non coupable."
+      ]
+     ],
+     "questions": [
+      [
+       "Un « litige » est...",
+       [
+        "un désaccord juridique",
+        "un accord",
+        "une loi"
+       ],
+       0,
+       "Le litige oppose deux parties."
+      ],
+      [
+       "« Statuer » signifie...",
+       [
+        "rendre une décision",
+        "rédiger une loi",
+        "payer une amende"
+       ],
+       0,
+       "Le juge statue sur l'affaire."
+      ]
+     ]
+    },
+    {
+     "title": "Évolution de la langue",
+     "vocab": [
+      [
+       "néologisme",
+       "mot récemment créé"
+      ],
+      [
+       "emprunt",
+       "mot pris à une autre langue"
+      ],
+      [
+       "vieux mot",
+       "mot qui a cessé d'être employé"
+      ],
+      [
+       "acronyme",
+       "mot formé des initiales : OTAN"
+      ],
+      [
+       "glissement de sens",
+       "évolution du sens d'un mot dans le temps"
+      ],
+      [
+       "franciser",
+       "adapter un mot étranger à la langue française"
+      ]
+     ],
+     "sentences": [
+      [
+       "« Numérique » a connu un",
+       ": il désigne désormais le monde digital.",
+       "glissement de sens",
+       [
+        "acronyme",
+        "emprunt"
+       ],
+       "Le sens s'est élargi avec les usages."
+      ],
+      [
+       "« Logiciel » est un mot",
+       "créé pour éviter « software ».",
+       "francisé",
+       [
+        "emprunté",
+        "vieux"
+       ],
+       "Franciser = adapter à la langue."
+      ],
+      [
+       "« Radar » est un",
+       ": RAdio Detection And Ranging.",
+       "acronyme",
+       [
+        "néologisme grammatical",
+        "emprunt"
+       ],
+       "L'acronyme forme un mot avec les initiales."
+      ]
+     ],
+     "questions": [
+      [
+       "Un « néologisme » est...",
+       [
+        "un mot récent",
+        "un mot disparu",
+        "un proverbe"
+       ],
+       0,
+       "Il naît d'un besoin d'expression nouveau."
+      ],
+      [
+       "« Week-end » en français est un...",
+       [
+        "emprunt à l'anglais",
+        "acronyme",
+        "vieux mot"
+       ],
+       0,
+       "L'emprunt vient d'une autre langue."
+      ]
+     ]
+    },
+    {
+     "title": "Littérature et critique",
+     "vocab": [
+      [
+       "allégorie",
+       "représentation d'une idée par une image concrète"
+      ],
+      [
+       "métaphore filée",
+       "métaphore poursuivie sur plusieurs lignes"
+      ],
+      [
+       "inference",
+       "conclusion tirée d'indices du texte"
+      ],
+      [
+       "registre tragique",
+       "tonalité marquée par le destin et la fatalité"
+      ],
+      [
+       "demythifier",
+       "faire perdre son caractère légendaire à quelque chose"
+      ],
+      [
+       "intertextualité",
+       "dialogue d'un texte avec d'autres textes"
+      ]
+     ],
+     "sentences": [
+      [
+       "La Fontaine fait parler les animaux : c'est une",
+       ".",
+       "allégorie",
+       [
+        "péripétie",
+        "épitaphe"
+       ],
+       "L'allégorie incarne une idée abstraite."
+      ],
+      [
+       "Le critique a",
+       "ce mythe en montrant ses contradictions.",
+       "démystifié",
+       [
+        "mythifié",
+        "chanté"
+       ],
+       "Démystifier = retirer l'aura."
+      ],
+      [
+       "Les références à Homère créent une",
+       "avec l'antiquité.",
+       "intertextualité",
+       [
+        "intrigue",
+        "introduction"
+       ],
+       "Les textes se répondent entre eux."
+      ]
+     ],
+     "questions": [
+      [
+       "Une « métaphore filée » est...",
+       [
+        "une image poursuivie longtemps",
+        "une répétition",
+        "une rime"
+       ],
+       0,
+       "Elle prolonge la même image."
+      ],
+      [
+       "L'intertextualité désigne...",
+       [
+        "les relations entre textes",
+        "l'orthographe",
+        "le titre d'un livre"
+       ],
+       0,
+       "Un texte dialogue avec d'autres."
+      ]
+     ]
+    },
+    {
+     "title": "Verbes et prépositions",
+     "vocab": [
+      [
+       "réussir à",
+       "réussir + à + infinitif"
+      ],
+      [
+       "s'attendre à",
+       "attendre quelque chose, + à"
+      ],
+      [
+       "penser de",
+       "donner son avis : que penses-tu de..."
+      ],
+      [
+       "manquer de",
+       "ne pas avoir assez de"
+      ],
+      [
+       "s'apercevoir de",
+       "remarquer, réaliser"
+      ],
+      [
+       "tendre à",
+       "viser, avoir tendance à"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il a",
+       "à convaincre le jury.",
+       "réussi",
+       [
+        "réussir",
+        "réussissait"
+       ],
+       "Réussir à + infinitif."
+      ],
+      [
+       "Je ne",
+       "pas de son arrivée.",
+       "m'attendais",
+       [
+        "attends",
+        "attendrai"
+       ],
+       "S'attendre à : je m'y attendais."
+      ],
+      [
+       "Ce texte",
+       "à montrer l'absurde.",
+       "tend",
+       [
+        "tinte",
+        "tonne"
+       ],
+       "Tendre à = viser."
+      ]
+     ],
+     "questions": [
+      [
+       "« Que penses-tu ___ ce film ? » :",
+       [
+        "de",
+        "à",
+        "sur"
+       ],
+       0,
+       "Penser de = donner un avis."
+      ],
+      [
+       "« S'apercevoir de » signifie...",
+       [
+        "se rendre compte",
+        "regarder",
+        "apparaître"
+       ],
+       0,
+       "Il s'agit de remarquer, constater."
+      ]
+     ]
+    },
+    {
+     "title": "Émotions fines",
+     "vocab": [
+      [
+       "nostalgie",
+       "regret mélancolique du passé"
+      ],
+      [
+       "joie",
+       "émotion intense de bonheur"
+      ],
+      [
+       "fébrilité",
+       "agitation nerveuse avant un événement"
+      ],
+      [
+       "apaisement",
+       "retour au calme après la tension"
+      ],
+      [
+       "malaise",
+       "gêne morale ou physique vague"
+      ],
+      [
+       "émerveillement",
+       "admiration joyeuse devant la beauté"
+      ]
+     ],
+     "sentences": [
+      [
+       "Une douce",
+       "l'a saisi en retrouvant son village natal.",
+       "nostalgie",
+       [
+        "fébrilité",
+        "malaise"
+       ],
+       "La nostalgie est un regret du passé."
+      ],
+      [
+       "Avant l'entretien, une certaine",
+       "l'habitait.",
+       "fébrilité",
+       [
+        "apaisement",
+        "sérénité"
+       ],
+       "La fébrilité est une agitation d'attente."
+      ],
+      [
+       "Face au paysage, il ressentait un profond",
+       ".",
+       "émerveillement",
+       [
+        "ennui",
+        "mépris"
+       ],
+       "L'émerveillement est une admiration joyeuse."
+      ]
+     ],
+     "questions": [
+      [
+       "La « nostalgie » est...",
+       [
+        "un regret mélancolique du passé",
+        "une peur du futur",
+        "une colère"
+       ],
+       0,
+       "Elle mêle douceur et regret."
+      ],
+      [
+       "L'« apaisement » désigne...",
+       [
+        "le retour au calme",
+        "une montée d'angoisse",
+        "une joie délirante"
+       ],
+       0,
+       "C'est la fin de la tension."
+      ]
+     ]
+    },
+    {
+     "title": "Reformulation et précision",
+     "vocab": [
+      [
+       "autrement dit",
+       "formule de reformulation"
+      ],
+      [
+       "en d'autres termes",
+       "exprimer la même idée avec d'autres mots"
+      ],
+      [
+       "c'est-à-dire",
+       "introduit une précision"
+      ],
+      [
+       "approximation",
+       "imprécision volontaire ou involontaire"
+      ],
+      [
+       "sémantique",
+       "science du sens des mots"
+      ],
+      [
+       "lapsus",
+       "erreur de langage involontaire"
+      ]
+     ],
+     "sentences": [
+      [
+       "Ce projet est ambitieux ;",
+       ", il coûtera cher.",
+       "autrement dit",
+       [
+        "par exemple",
+        "cependant"
+       ],
+       "« Autrement dit » reformule."
+      ],
+      [
+       "Il partira mardi,",
+       "dans trois jours.",
+       "c'est-à-dire",
+       [
+        "autrement dit",
+        "néanmoins"
+       ],
+       "« C'est-à-dire » précise."
+      ],
+      [
+       "Son",
+       "de vocabulaire rendait son propos flou.",
+       "approximation",
+       [
+        "précision",
+        "richesse"
+       ],
+       "L'approximation nuit à la clarté."
+      ]
+     ],
+     "questions": [
+      [
+       "« En d'autres termes » sert à...",
+       [
+        "reformuler",
+        "opposer",
+        "exemplifier"
+       ],
+       0,
+       "On reformule pour clarifier."
+      ],
+      [
+       "Un « lapsus » est...",
+       [
+        "une erreur involontaire de langage",
+        "un style élevé",
+        "une figure de style"
+       ],
+       0,
+       "Le lapsus échappe à la volonté."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "name": "Niveau 6 · C2",
+   "description": "Maîtrise : figures de style, culture littéraire, finesse lexicale.",
+   "steps": [
+    {
+     "title": "Les figures de style",
+     "vocab": [
+      [
+       "anaphore",
+       "répétition d'un mot en début de phrases ou de vers"
+      ],
+      [
+       "chiasme",
+       "croisement symétrique de deux groupes : ABBA"
+      ],
+      [
+       "oxymore",
+       "alliance de mots contradictoires : une claire obscurité"
+      ],
+      [
+       "hypallage",
+       "attribuer à un mot ce qui convient à un autre : un sanglot infini"
+      ],
+      [
+       "litote",
+       "dire moins pour suggérer plus"
+      ],
+      [
+       "hyperbole",
+       "exagération expressive : mourir de rire"
+      ]
+     ],
+     "sentences": [
+      [
+       "« Rome, l'unique objet de mon ressentiment » : la répétition de « Rome » en tête de vers est une",
+       ".",
+       "anaphore",
+       [
+        "chiasme",
+        "litote"
+       ],
+       "Racine ouvre chaque vers par « Rome » : anaphore."
+      ],
+      [
+       "« Cette obscure clarté » réunit deux contraires : c'est un",
+       ".",
+       "oxymore",
+       [
+        "pléonasme",
+        "anaphore"
+       ],
+       "Corneille allie obscure et clarté : oxymore."
+      ],
+      [
+       "« Va, je ne te hais point » dit moins pour suggérer plus : c'est une",
+       ".",
+       "litote",
+       [
+        "hyperbole",
+        "oxymore"
+       ],
+       "Dire « ne pas haïr » pour dire aimer : litote."
+      ]
+     ],
+     "questions": [
+      [
+       "Un « chiasme » repose sur...",
+       [
+        "un croisement symétrique ABBA",
+        "une répétition en tête de vers",
+        "une contradiction de mots"
+       ],
+       0,
+       "Les éléments se croisent en miroir : A B B A."
+      ],
+      [
+       "« Un sanglot infini » est une...",
+       [
+        "hypallage",
+        "anaphore",
+        "énumération"
+       ],
+       0,
+       "Verlaine déplace le sanglot sur « infini »."
+      ]
+     ]
+    },
+    {
+     "title": "Citations et culture littéraire",
+     "vocab": [
+      [
+       "humanisme",
+       "pensée qui place l'homme au centre, à la Renaissance"
+      ],
+      [
+       "préciosité",
+       "recherche affectée d'élégance au XVIIe siècle"
+      ],
+      [
+       "naturalisme",
+       "école de Zola : l'hérédité et le milieu déterminent l'homme"
+      ],
+      [
+       "surréalisme",
+       "mouvement de Breton : écriture automatique et rêve"
+      ],
+      [
+       "engagement",
+       "prise de position littéraire, comme chez Sartre"
+      ],
+      [
+       "absurde",
+       "sentiment du non-sens du monde, chez Camus"
+      ]
+     ],
+     "sentences": [
+      [
+       "Zola incarne le",
+       "avec Les Rougon-Macquart.",
+       "naturalisme",
+       [
+        "surréalisme",
+        "classicisme"
+       ],
+       "Zola applique la méthode scientifique au roman."
+      ],
+      [
+       "Le",
+       "naît avec le Manifeste de Breton en 1924.",
+       "surréalisme",
+       [
+        "naturalisme",
+        "symbolisme"
+       ],
+       "Le surréalisme explore l'inconscient et le rêve."
+      ],
+      [
+       "Sartre défend une littérature",
+       ", qui prend position.",
+       "engagée",
+       [
+        "pure",
+        "formelle"
+       ],
+       "L'écrivain engagé participe aux combats de son temps."
+      ]
+     ],
+     "questions": [
+      [
+       "L'« absurde » camusien désigne...",
+       [
+        "le divorce entre l'homme et le monde",
+        "un comique léger",
+        "un style compliqué"
+       ],
+       0,
+       "L'absurde naît de la confrontation entre l'homme et un monde muet."
+      ],
+      [
+       "La préciosité est...",
+       [
+        "une élégance affectée du XVIIe siècle",
+        "un courant du XXe siècle",
+        "un genre théâtral"
+       ],
+       0,
+       "Les précieuses raffinaient le langage à l'excès."
+      ]
+     ]
+    },
+    {
+     "title": "Vocabulaire philosophique",
+     "vocab": [
+      [
+       "connaissance",
+       "acquisition justifiée d'un savoir"
+      ],
+      [
+       "opinion",
+       "croyance non démontrée, fragile"
+      ],
+      [
+       "essence",
+       "ce qu'une chose est nécessairement"
+      ],
+      [
+       "existence",
+       "fait d'être, d'être là"
+      ],
+      [
+       "dialectique",
+       "débat par thèse, antithèse et synthèse"
+      ],
+      [
+       "moralité",
+       "ensemble des normes du bien et du mal"
+      ]
+     ],
+     "sentences": [
+      [
+       "La",
+       "exige des preuves, l'opinion s'en contente rarement.",
+       "connaissance",
+       [
+        "rumeur",
+        "croyance"
+       ],
+       "Savoir et croire ne se confondent pas."
+      ],
+      [
+       "Chez Sartre, l'",
+       "précède l'essence.",
+       "existence",
+       [
+        "essence",
+        "conscience"
+       ],
+       "L'homme se définit par ses actes."
+      ],
+      [
+       "La",
+       "oppose des positions pour dépasser le conflit.",
+       "dialectique",
+       [
+        "diatribe",
+        "logique"
+       ],
+       "Thèse, antithèse, synthèse."
+      ]
+     ],
+     "questions": [
+      [
+       "Que signifie « l'existence précède l'essence » ?",
+       [
+        "L'homme se fait par ses choix",
+        "L'homme est entièrement déterminé",
+        "Dieu définit l'homme d'avance"
+       ],
+       0,
+       "Formule de l'existentialisme sartrien."
+      ],
+      [
+       "La « dialectique » procède par...",
+       [
+        "thèse, antithèse, synthèse",
+        "anecdotes",
+        "répétitions"
+       ],
+       0,
+       "Elle dépasse les contradictions."
+      ]
+     ]
+    },
+    {
+     "title": "Nuances argumentatives",
+     "vocab": [
+      [
+       "concession",
+       "admettre un point adverse avant de le dépasser"
+      ],
+      [
+       "restriction",
+       "limite apportée à une affirmation"
+      ],
+      [
+       "nuance",
+       "précision qui module une idée"
+      ],
+      [
+       "réserve",
+       "doute exprimé sur une affirmation"
+      ],
+      [
+       "amplification",
+       "développement qui grossit une idée"
+      ],
+      [
+       "rectification",
+       "correction d'une déclaration antérieure"
+      ]
+     ],
+     "sentences": [
+      [
+       "Certes, l'idée séduit ;",
+       "elle reste coûteuse.",
+       "toutefois",
+       [
+        "aussi",
+        "puisque"
+       ],
+       "La concession prépare l'objection."
+      ],
+      [
+       "J'accepte le principe,",
+       "de garde-fous solides.",
+       "sous réserve",
+       [
+        "au risque",
+        "à défaut"
+       ],
+       "Exprimer une réserve : sous réserve de."
+      ],
+      [
+       "Le coût explose,",
+       "que le projet doive être revu.",
+       "au point",
+       [
+        "en sorte",
+        "afin"
+       ],
+       "« Au point que » amplifie la conséquence."
+      ]
+     ],
+     "questions": [
+      [
+       "« Certes... mais » introduit...",
+       [
+        "une concession suivie d'une objection",
+        "une cause",
+        "une conclusion"
+       ],
+       0,
+       "Structure argumentative classique."
+      ],
+      [
+       "La « rectification » sert à...",
+       [
+        "corriger ce qui a été dit",
+        "exagérer un point",
+        "conclure un débat"
+       ],
+       0,
+       "On rectifie une déclaration passée."
+      ]
+     ]
+    },
+    {
+     "title": "Lexique scientifique et technique",
+     "vocab": [
+      [
+       "hypothèse",
+       "supposition à vérifier par l'expérience"
+      ],
+      [
+       "expérimentation",
+       "mise à l'épreuve d'une hypothèse en laboratoire"
+      ],
+      [
+       "validation",
+       "confirmation d'un résultat"
+      ],
+      [
+       "paradigme",
+       "cadre de pensée dominant d'une époque"
+      ],
+      [
+       "falsifiable",
+       "qui peut être mis en défaut par l'expérience"
+      ],
+      [
+       "corrélation",
+       "lien statistique, non forcément causal"
+      ]
+     ],
+     "sentences": [
+      [
+       "Une hypothèse scientifique doit être",
+       ".",
+       "falsifiable",
+       [
+        "vérifiée d'avance",
+        "indiscutable"
+       ],
+       "Popper exige la falsifiabilité."
+      ],
+      [
+       "Une",
+       "n'implique pas de causalité.",
+       "corrélation",
+       [
+        "démonstration",
+        "loi"
+       ],
+       "Corréler n'est pas causer."
+      ],
+      [
+       "Einstein a bouleversé le",
+       "newtonien.",
+       "paradigme",
+       [
+        "prototype",
+        "programme"
+       ],
+       "Le paradigme est un cadre dominant."
+      ]
+     ],
+     "questions": [
+      [
+       "Une « corrélation » prouve-t-elle une cause ?",
+       [
+        "Non, seulement un lien statistique",
+        "Oui, toujours",
+        "Elle ne prouve rien du tout"
+       ],
+       0,
+       "Corrélation et causalité se distinguent."
+      ],
+      [
+       "Un « paradigme » est...",
+       [
+        "un cadre de pensée dominant",
+        "un instrument de mesure",
+        "une erreur de calcul"
+       ],
+       0,
+       "Kuhn en a fait un concept clé."
+      ]
+     ]
+    },
+    {
+     "title": "Langue très soutenue",
+     "vocab": [
+      [
+       "obnubiler",
+       "obséder, occuper l'esprit sans relâche"
+      ],
+      [
+       "jauger",
+       "estimer, évaluer finement"
+      ],
+      [
+       "soustraire",
+       "retirer ou dissimuler"
+      ],
+      [
+       "avoisiner",
+       "être proche de, frôler"
+      ],
+      [
+       "s'adonner",
+       "se consacrer à une activité avec plaisir"
+      ],
+      [
+       "éluder",
+       "éviter habilement une question"
+      ]
+     ],
+     "sentences": [
+      [
+       "Cette question l'",
+       "depuis des semaines.",
+       "obnubile",
+       [
+        "ennuie",
+        "réjouit"
+       ],
+       "Obnubiler = hanter l'esprit."
+      ],
+      [
+       "Il",
+       "la situation d'un regard exercé.",
+       "jauge",
+       [
+        "touche",
+        "joug"
+       ],
+       "Jauger = évaluer finement."
+      ],
+      [
+       "Le ministre a",
+       "la question gênante.",
+       "éludée",
+       [
+        "élaborée",
+        "élue"
+       ],
+       "Éluder = esquiver une difficulté."
+      ]
+     ],
+     "questions": [
+      [
+       "« S'adonner à » signifie...",
+       [
+        "se consacrer à avec plaisir",
+        "se battre contre",
+        "renoncer à"
+       ],
+       0,
+       "S'adonner aux mathématiques, à la musique."
+      ],
+      [
+       "« Éluder » signifie...",
+       [
+        "éviter habilement",
+        "illuminer",
+        "élire"
+       ],
+       0,
+       "Il élude la question : il l'esquive."
+      ]
+     ]
+    },
+    {
+     "title": "Proverbes et sens figuré",
+     "vocab": [
+      [
+       "à bon chat, bon rat",
+       "à adversaire habile, réponse habile"
+      ],
+      [
+       "l'habit ne fait pas le moine",
+       "l'apparence ne garantit pas la réalité"
+      ],
+      [
+       "faire d'une pierre deux coups",
+       "réaliser deux buts d'un seul geste"
+      ],
+      [
+       "vouloir le beurre et l'argent du beurre",
+       "vouloir tout, même les avantages incompatibles"
+      ],
+      [
+       "noyer le poisson",
+       "embrouiller le débat pour éviter la question"
+      ],
+      [
+       "il n'y a pas de fumée sans feu",
+       "une rumeur a souvent un fond de vérité"
+      ]
+     ],
+     "sentences": [
+      [
+       "En réglant deux problèmes d'un coup, il a",
+       ".",
+       "fait d'une pierre deux coups",
+       [
+        "vendu la mèche",
+        "tiré un trait"
+       ],
+       "Un geste, deux résultats."
+      ],
+      [
+       "Il veut l'avantage sans payer : il veut",
+       ".",
+       "le beurre et l'argent du beurre",
+       [
+        "la lune à plein ciel",
+        "la poudre aux yeux"
+       ],
+       "Vouloir tout sans contrepartie."
+      ],
+      [
+       "Pour éviter ma question, il a",
+       ".",
+       "noyé le poisson",
+       [
+        "tué le taureau",
+        "tiré le rideau"
+       ],
+       "Noyer le poisson = embrouiller."
+      ]
+     ],
+     "questions": [
+      [
+       "« L'habit ne fait pas le moine » signifie...",
+       [
+        "les apparences trompent",
+        "il faut s'habiller",
+        "les moines sont pauvres"
+       ],
+       0,
+       "Le fond compte plus que la forme."
+      ],
+      [
+       "« À bon chat, bon rat » signifie...",
+       [
+        "à adversaire habile, réponse habile",
+        "les chats mangent les rats",
+        "la patience vient à bout de tout"
+       ],
+       0,
+       "Duel d'adresse entre deux parties."
+      ]
+     ]
+    },
+    {
+     "title": "Humour et ironie",
+     "vocab": [
+      [
+       "second degré",
+       "comprendre au-delà du sens littéral"
+      ],
+      [
+       "décalage",
+       "écart entre l'attendu et le dit, source de comique"
+      ],
+      [
+       "autodérision",
+       "ironie dirigée contre soi-même"
+      ],
+      [
+       "parodie",
+       "imitation burlesque d'un style"
+      ],
+      [
+       "calembour",
+       "jeu de mots fondé sur une double signification"
+      ],
+      [
+       "pince-sans-rire",
+       "personne qui fait de l'humour sans rire"
+      ]
+     ],
+     "sentences": [
+      [
+       "Son",
+       "sur ses propres échecs désarme la critique.",
+       "autodérision",
+       [
+        "arrogance",
+        "amnésie"
+       ],
+       "Rire de soi désamorce l'attaque."
+      ],
+      [
+       "Son spectacle est une",
+       "des séries policières.",
+       "parodie",
+       [
+        "paraphrase",
+        "panégyrique"
+       ],
+       "La parodie imite pour faire rire."
+      ],
+      [
+       "Un",
+       "joue sur la double signification des mots.",
+       "calembour",
+       [
+        "cliché",
+        "colloque"
+       ],
+       "Le calembour exploite les sons et les sens."
+      ]
+     ],
+     "questions": [
+      [
+       "Le « second degré » consiste à...",
+       [
+        "comprendre au-delà du littéral",
+        "parler au ralenti",
+        "répéter deux fois"
+       ],
+       0,
+       "Il demande de lire entre les lignes."
+      ],
+      [
+       "Une « pince-sans-rire » est...",
+       [
+        "une personne qui fait de l'humour sans rire",
+        "un outil de menuisier",
+        "une fête foraine"
+       ],
+       0,
+       "L'humour est livré avec un visage impassible."
+      ]
+     ]
+    },
+    {
+     "title": "Mots rares et précieux",
+     "vocab": [
+      [
+       "sérénité",
+       "paix profonde de l'esprit"
+      ],
+      [
+       "effluve",
+       "émanation, odeur qui se dégage"
+      ],
+      [
+       "concupiscence",
+       "désir sensible, appétit"
+      ],
+      [
+       "utopie",
+       "société idéale rêvée, souvent impossible"
+      ],
+      [
+       "dystopie",
+       "société cauchemardesque, contraire de l'utopie"
+      ],
+      [
+       "quiétude",
+       "état de tranquillité, de repos"
+      ]
+     ],
+     "sentences": [
+      [
+       "Un léger",
+       "de lavande flottait dans la pièce.",
+       "effluve",
+       [
+        "éclat",
+        "écho"
+       ],
+       "L'effluve est une émanation odorante."
+      ],
+      [
+       "Orwell peint une",
+       "dans 1984.",
+       "dystopie",
+       [
+        "utopie",
+        "apologie"
+       ],
+       "La dystopie inverse l'utopie."
+      ],
+      [
+       "Il goûtait la",
+       "de sa campagne.",
+       "quiétude",
+       [
+        "quête",
+        "quarantaine"
+       ],
+       "La quiétude est un calme durable."
+      ]
+     ],
+     "questions": [
+      [
+       "Une « dystopie » est...",
+       [
+        "une société cauchemardesque",
+        "un paradis idéal",
+        "un poème lyrique"
+       ],
+       0,
+       "Opposée à l'utopie."
+      ],
+      [
+       "Un « effluve » est...",
+       [
+        "une odeur qui se dégage",
+        "un courant d'eau",
+        "un cri"
+       ],
+       0,
+       "Souvent dit des parfums ou exhalaisons."
+      ]
+     ]
+    },
+    {
+     "title": "Lexique des arts",
+     "vocab": [
+      [
+       "audace",
+       "hardiesse créative qui bouscule les codes"
+      ],
+      [
+       "épure",
+       "réduction aux éléments essentiels"
+      ],
+      [
+       "cadre",
+       "limites de l'image ou de la scène"
+      ],
+      [
+       "vernissage",
+       "inauguration d'une exposition"
+      ],
+      [
+       "minutie",
+       "soin extrême du détail"
+      ],
+      [
+       "esthétique",
+       "science du beau, sensibilité à la beauté"
+      ]
+     ],
+     "sentences": [
+      [
+       "Son tableau frappe par son",
+       ": rien de superflu.",
+       "épure",
+       [
+        "fatras",
+        "façon"
+       ],
+       "L'épure va à l'essentiel."
+      ],
+      [
+       "Ce miniaturiste peint avec une grande",
+       ".",
+       "minutie",
+       [
+        "rapidité",
+        "maladresse"
+       ],
+       "La minutie est la précision du détail."
+      ],
+      [
+       "L'",
+       "de ce musée a réuni deux cents œuvres.",
+       "vernissage",
+       [
+        "verniculture",
+        "vernancière"
+       ],
+       "Le vernissage ouvre l'exposition."
+      ]
+     ],
+     "questions": [
+      [
+       "L'« esthétique » traite...",
+       [
+        "du beau et de l'art",
+        "du droit",
+        "des nombres"
+       ],
+       0,
+       "Philosophie de l'art et du beau."
+      ],
+      [
+       "L'« audace » artistique est...",
+       [
+        "une hardiesse qui bouscule les codes",
+        "une timidité",
+        "une copie"
+       ],
+       0,
+       "Elle renouvelle la création."
+      ]
+     ]
+    },
+    {
+     "title": "Faux amis et pièges",
+     "vocab": [
+      [
+       "éventuellement",
+       "peut-être, non pas « finalement »"
+      ],
+      [
+       "actuellement",
+       "en ce moment, non pas « réellement »"
+      ],
+      [
+       "sensible",
+       "qui ressent, non pas « raisonnable »"
+      ],
+      [
+       "sensibilité",
+       "capacité à ressentir les émotions"
+      ],
+      [
+       "demander",
+       "poser une question, à distinguer de « exiger »"
+      ],
+      [
+       "informer",
+       "donner une information, non pas « signaler »"
+      ]
+     ],
+     "sentences": [
+      [
+       "Il",
+       "s'il viendra : rien n'est sûr.",
+       "demande",
+       [
+        "exige",
+        "oblige"
+       ],
+       "Demander laisse le choix ; exiger s'impose."
+      ],
+      [
+       "",
+       "le chômage baisse.",
+       "Actuellement",
+       [
+        "Finalement",
+        "Réellement"
+       ],
+       "Actuellement = en ce moment."
+      ],
+      [
+       "C'est une personne très",
+       ": elle perçoit les émotions.",
+       "sensible",
+       [
+        "sensée",
+        "sensuelle"
+       ],
+       "Sensible ≠ raisonnable."
+      ]
+     ],
+     "questions": [
+      [
+       "« Actuellement » signifie...",
+       [
+        "en ce moment",
+        "réellement",
+        "finalement"
+       ],
+       0,
+       "Faux ami de « actually »."
+      ],
+      [
+       "« Éventuellement » signifie...",
+       [
+        "peut-être",
+        "enfin",
+        "vraiment"
+       ],
+       0,
+       "Faux ami de « eventually »."
+      ]
+     ]
+    },
+    {
+     "title": "L'art de la synthèse",
+     "vocab": [
+      [
+       "synthèse",
+       "réunion organisée des idées essentielles"
+      ],
+      [
+       "problématique",
+       "formulation des enjeux d'une question"
+      ],
+      [
+       "concision",
+       "qualité de ce qui est bref et dense"
+      ],
+      [
+       "hiérarchiser",
+       "ordonner par importance"
+      ],
+      [
+       "impasse",
+       "situation sans issue apparente"
+      ],
+      [
+       "ouverture",
+       "élargissement final vers une autre question"
+      ]
+     ],
+     "sentences": [
+      [
+       "Sa",
+       "tient en dix lignes denses.",
+       "synthèse",
+       [
+        "somme",
+        "sommaire"
+       ],
+       "Synthétiser = condenser l'essentiel."
+      ],
+      [
+       "La",
+       "du sujet se pose en termes modernes.",
+       "problématique",
+       [
+        "préambule",
+        "prosodie"
+       ],
+       "Elle formule l'enjeu du sujet."
+      ],
+      [
+       "Après ce constat, l'",
+       "paraît fermée ; il faut innover.",
+       "impasse",
+       [
+        "issue",
+        "trêve"
+       ],
+       "L'impasse est une voie sans issue."
+      ]
+     ],
+     "questions": [
+      [
+       "Une « problématique » est...",
+       [
+        "la formulation des enjeux d'une question",
+        "un problème informatique",
+        "une phrase banale"
+       ],
+       0,
+       "Elle structure la réflexion."
+      ],
+      [
+       "« Hiérarchiser » signifie...",
+       [
+        "ordonner par importance",
+        "supprimer",
+        "copier"
+       ],
+       0,
+       "On hiérarchise les arguments."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
