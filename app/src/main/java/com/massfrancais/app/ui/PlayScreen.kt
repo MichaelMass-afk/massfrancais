@@ -8,18 +8,23 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Timer
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -30,6 +35,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.massfrancais.app.data.Exercise
 import com.massfrancais.app.game.AppViewModel
+import kotlinx.coroutines.delay
+
+private const val EXERCISE_TIME_MS = 20_000L
 
 @Composable
 fun PlayScreen(vm: AppViewModel) {
@@ -60,6 +68,7 @@ fun PlayScreen(vm: AppViewModel) {
 private fun ChoiceExercise(vm: AppViewModel, exercise: Exercise.Choice) {
     var selected by remember(exercise) { mutableStateOf<Int?>(null) }
     var checked by remember(exercise) { mutableStateOf(false) }
+    var timedOut by remember(exercise) { mutableStateOf(false) }
 
     Column(
         modifier = Modifier
@@ -68,6 +77,12 @@ private fun ChoiceExercise(vm: AppViewModel, exercise: Exercise.Choice) {
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
+        ExerciseTimer(vm, exercise, checked) {
+            timedOut = true
+            checked = true
+            vm.registerAnswer(false)
+            SoundPlayer.playWrong()
+        }
         Text(
             text = exercise.prompt,
             style = MaterialTheme.typography.titleMedium,
@@ -95,9 +110,13 @@ private fun ChoiceExercise(vm: AppViewModel, exercise: Exercise.Choice) {
             }
         }
         if (checked) {
-            val correct = selected == exercise.answerIndex
+            val correct = !timedOut && selected == exercise.answerIndex
             Text(
-                text = if (correct) "Bravo, c'est correct !" else "Ce n'est pas la bonne réponse.",
+                text = when {
+                    timedOut -> "Temps écoulé !"
+                    correct -> "Bravo, c'est correct !"
+                    else -> "Ce n'est pas la bonne réponse."
+                },
                 color = if (correct) CorrectGreen else WrongRed,
                 style = MaterialTheme.typography.titleSmall
             )
@@ -114,7 +133,9 @@ private fun ChoiceExercise(vm: AppViewModel, exercise: Exercise.Choice) {
             Button(
                 onClick = {
                     checked = true
-                    vm.registerAnswer(selected == exercise.answerIndex)
+                    val correct = selected == exercise.answerIndex
+                    vm.registerAnswer(correct)
+                    if (correct) SoundPlayer.playCorrect() else SoundPlayer.playWrong()
                 },
                 enabled = selected != null,
                 modifier = Modifier.fillMaxWidth()
@@ -132,6 +153,7 @@ private fun MatchExercise(vm: AppViewModel, exercise: Exercise.Match) {
     var matched by remember(exercise) { mutableStateOf(setOf<Int>()) }
     var errors by remember(exercise) { mutableIntStateOf(0) }
     var checked by remember(exercise) { mutableStateOf(false) }
+    var timedOut by remember(exercise) { mutableStateOf(false) }
 
     Column(
         modifier = Modifier
@@ -139,6 +161,12 @@ private fun MatchExercise(vm: AppViewModel, exercise: Exercise.Match) {
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
+        ExerciseTimer(vm, exercise, checked) {
+            timedOut = true
+            checked = true
+            vm.registerAnswer(false)
+            SoundPlayer.playWrong()
+        }
         Text(
             text = exercise.prompt,
             style = MaterialTheme.typography.titleMedium,
@@ -180,6 +208,7 @@ private fun MatchExercise(vm: AppViewModel, exercise: Exercise.Match) {
                                     if (newMatched.size == exercise.pairs.size) {
                                         checked = true
                                         vm.registerAnswer(errors == 0)
+                                        if (errors == 0) SoundPlayer.playCorrect() else SoundPlayer.playWrong()
                                     }
                                 } else {
                                     errors++
@@ -199,9 +228,12 @@ private fun MatchExercise(vm: AppViewModel, exercise: Exercise.Match) {
         }
         if (checked) {
             Text(
-                text = if (errors == 0) "Parfait, toutes les associations sont correctes !"
-                else "Associations terminées avec $errors erreur(s).",
-                color = if (errors == 0) CorrectGreen else WrongRed,
+                text = when {
+                    timedOut -> "Temps écoulé !"
+                    errors == 0 -> "Parfait, toutes les associations sont correctes !"
+                    else -> "Associations terminées avec $errors erreur(s)."
+                },
+                color = if (!timedOut && errors == 0) CorrectGreen else WrongRed,
                 style = MaterialTheme.typography.titleSmall
             )
             Button(
@@ -211,6 +243,51 @@ private fun MatchExercise(vm: AppViewModel, exercise: Exercise.Match) {
                 Text("Continuer")
             }
         }
+    }
+}
+
+@Composable
+private fun ExerciseTimer(
+    vm: AppViewModel,
+    exercise: Exercise,
+    checked: Boolean,
+    onTimeout: () -> Unit
+) {
+    if (!vm.timedMode) return
+    var timeLeftMs by remember(exercise) { mutableLongStateOf(EXERCISE_TIME_MS) }
+
+    LaunchedEffect(exercise, checked) {
+        if (checked) return@LaunchedEffect
+        while (timeLeftMs > 0) {
+            delay(100)
+            timeLeftMs -= 100
+        }
+        if (!checked) onTimeout()
+    }
+
+    val fraction = (timeLeftMs.toFloat() / EXERCISE_TIME_MS).coerceIn(0f, 1f)
+    val urgent = fraction < 0.25f
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Icon(
+            imageVector = Icons.Filled.Timer,
+            contentDescription = null,
+            tint = if (urgent) WrongRed else BluePrimary
+        )
+        Spacer(modifier = Modifier.padding(horizontal = 4.dp))
+        LinearProgressIndicator(
+            progress = { fraction },
+            color = if (urgent) WrongRed else BluePrimary,
+            modifier = Modifier.weight(1f)
+        )
+        Spacer(modifier = Modifier.padding(horizontal = 6.dp))
+        Text(
+            text = "${(timeLeftMs + 999) / 1000} s",
+            style = MaterialTheme.typography.labelLarge,
+            color = if (urgent) WrongRed else MaterialTheme.colorScheme.onSurface
+        )
     }
 }
 

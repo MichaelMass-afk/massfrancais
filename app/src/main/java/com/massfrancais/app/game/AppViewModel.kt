@@ -9,6 +9,7 @@ import com.massfrancais.app.data.ContentRepository
 import com.massfrancais.app.data.Exercise
 import com.massfrancais.app.data.LevelContent
 import com.massfrancais.app.data.ProgressStore
+import com.massfrancais.app.ui.SoundPlayer
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 
@@ -41,6 +42,22 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         private set
     var playFinished by mutableStateOf(false)
         private set
+
+    var timedMode by mutableStateOf(progressStore.isTimedMode())
+        private set
+    var soundEnabled by mutableStateOf(progressStore.isSoundEnabled())
+        private set
+
+    fun toggleTimedMode() {
+        timedMode = !timedMode
+        progressStore.setTimedMode(timedMode)
+    }
+
+    fun toggleSound() {
+        soundEnabled = !soundEnabled
+        progressStore.setSoundEnabled(soundEnabled)
+        SoundPlayer.setEnabled(soundEnabled)
+    }
 
     fun openSteps(levelIndex: Int) {
         _screen.value = Screen.Steps(levelIndex)

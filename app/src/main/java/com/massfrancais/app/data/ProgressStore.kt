@@ -32,5 +32,22 @@ class ProgressStore(context: Context) {
         return count
     }
 
+    fun isTimedMode(): Boolean = prefs.getBoolean(KEY_TIMED, false)
+
+    fun setTimedMode(value: Boolean) {
+        prefs.edit().putBoolean(KEY_TIMED, value).apply()
+    }
+
+    fun isSoundEnabled(): Boolean = prefs.getBoolean(KEY_SOUND, true)
+
+    fun setSoundEnabled(value: Boolean) {
+        prefs.edit().putBoolean(KEY_SOUND, value).apply()
+    }
+
     private fun key(levelId: String, stepIndex: Int): String = "$levelId#$stepIndex"
+
+    private companion object {
+        const val KEY_TIMED = "timed_mode"
+        const val KEY_SOUND = "sound_enabled"
+    }
 }

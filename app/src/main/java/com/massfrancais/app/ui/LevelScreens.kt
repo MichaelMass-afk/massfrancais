@@ -10,10 +10,15 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Timer
+import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -37,6 +42,25 @@ fun LevelListScreen(vm: AppViewModel) {
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
+            item {
+                Card(
+                    modifier = Modifier.fillMaxWidth(),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+                ) {
+                    SettingsRow(
+                        icon = { Icon(Icons.Filled.Timer, contentDescription = null, tint = BluePrimary) },
+                        label = "Mode chronométré (20 s par exercice)",
+                        checked = vm.timedMode,
+                        onToggle = { vm.toggleTimedMode() }
+                    )
+                    SettingsRow(
+                        icon = { Icon(Icons.Filled.VolumeUp, contentDescription = null, tint = BluePrimary) },
+                        label = "Effets sonores",
+                        checked = vm.soundEnabled,
+                        onToggle = { vm.toggleSound() }
+                    )
+                }
+            }
             itemsIndexed(vm.levels) { index, level ->
                 val completed = vm.completedSteps(level.id, level.steps.size)
                 Card(
@@ -78,6 +102,30 @@ fun LevelListScreen(vm: AppViewModel) {
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun SettingsRow(
+    icon: @Composable () -> Unit,
+    label: String,
+    checked: Boolean,
+    onToggle: () -> Unit
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        icon()
+        Spacer(modifier = Modifier.padding(start = 10.dp))
+        Text(
+            text = label,
+            style = MaterialTheme.typography.bodyMedium,
+            modifier = Modifier.weight(1f)
+        )
+        Switch(checked = checked, onCheckedChange = { onToggle() })
     }
 }
 
