@@ -25,7 +25,15 @@ Chaque étape propose **10 exercices** de trois types :
 - **Texte à trous** — compléter une phrase avec le bon mot ;
 - plus des QCM de vocabulaire générés automatiquement à partir du lexique de l'étape.
 
-La progression est sauvegardée localement sur l'appareil (SharedPreferences).
+Fonctionnalités de jeu :
+
+- **Mode chronométré** (optionnel) — 20 secondes par exercice, activable depuis
+  l'écran d'accueil ; le temps écoulé compte comme une erreur ;
+- **Effets sonores** — succès, erreur et victoire (générés par script dans
+  `tools/generate_sounds.py`), désactivables depuis l'écran d'accueil.
+
+La progression, les réglages (sons, chronomètre) sont sauvegardés localement
+sur l'appareil (SharedPreferences).
 
 ## Technologie
 
@@ -48,8 +56,9 @@ app/src/main/java/com/massfrancais/app/
 └── ui/
     ├── Theme.kt               # thème Material 3
     ├── Common.kt              # en-tête, étoiles
-    ├── LevelScreens.kt        # liste des niveaux et des étapes
-    ├── PlayScreen.kt          # écran de jeu (QCM, texte à trous, associations)
+    ├── SoundPlayer.kt         # effets sonores (SoundPool)
+    ├── LevelScreens.kt        # liste des niveaux, des étapes et réglages
+    ├── PlayScreen.kt          # écran de jeu (QCM, texte à trous, associations, chrono)
     └── ResultScreen.kt        # score, étoiles, rejouer
 ```
 
@@ -66,6 +75,13 @@ python3 generate_content.py
 Le script valide chaque étape (6 mots de vocabulaire, 3 phrases à trous,
 2 questions, options uniques, index de réponse correct) avant d'écrire
 `app/src/main/assets/fr_content.json`.
+
+Pour régénérer les effets sonores (WAV dans `app/src/main/res/raw/`) :
+
+```bash
+cd tools
+python3 generate_sounds.py
+```
 
 ## Compiler et tester
 

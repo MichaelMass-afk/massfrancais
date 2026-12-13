@@ -17,6 +17,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
@@ -29,6 +30,10 @@ fun ResultScreen(vm: AppViewModel, levelIndex: Int, stepIndex: Int, score: Int) 
     val stars = vm.starsFor(score)
     val passed = score >= ContentRepository.PASS_SCORE
     val hasNextStep = stepIndex + 1 < vm.levels.getOrNull(levelIndex)?.steps?.size ?: false
+
+    LaunchedEffect(passed) {
+        if (passed) SoundPlayer.playWin()
+    }
 
     Column(
         modifier = Modifier
